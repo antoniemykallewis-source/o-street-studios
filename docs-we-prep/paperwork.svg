@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 650 580" fill="none">
+ <defs>
+  <linearGradient id="folder" x1=".4" y1="0" x2=".9" y2=".9"><stop stop-color="#f99172"/><stop offset=".87" stop-color="#d45042"/><stop offset="1" stop-color="#b93639"/></linearGradient>
+  <linearGradient id="page" x1="0" y1=".1" x2="1" y2=".9"><stop stop-color="#fffdf3"/><stop offset=".7" stop-color="#fcf5e5"/><stop offset=".94" stop-color="#f7eed9"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#995827"/><stop offset=".19" stop-color="#eab86c"/><stop offset=".32" stop-color="#fff6be"/><stop offset=".6" stop-color="#eeb367"/><stop offset=".87" stop-color="#88521e"/><stop offset="1" stop-color="#f1bd70"/></linearGradient>
+  <linearGradient id="wine"><stop stop-color="#310919"/><stop offset=".13" stop-color="#62102b"/><stop offset=".27" stop-color="#b5394b"/><stop offset=".35" stop-color="#8d1738"/><stop offset=".7" stop-color="#441022"/><stop offset=".92" stop-color="#210817"/><stop offset="1" stop-color="#5b1725"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-35%" width="180%" height="190%" color-interpolation-filters="sRGB"><feDropShadow dx="6" dy="14" stdDeviation="13" flood-color="#691431" flood-opacity=".22"/></filter>
+  <filter id="edge" x="-35%" y="-35%" width="180%" height="190%" color-interpolation-filters="sRGB"><feDropShadow dx="1" dy="4" stdDeviation="3" flood-color="#401223" flood-opacity=".25"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  <path id="row" d="M0 1h15v15H0zM30 4h151M30 14h104" stroke="#ab9281" stroke-width="1.4"/>
+  <path id="check" d="M-1 7l7 6q5-9 15-17" stroke="#a8243c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="folderShape" d="M0 38V7Q0 0 7 0H147Q156 0 161 9L175 29Q178 34 186 34H423Q431 34 431 42V417Q431 425 423 425H7Q0 425 0 417Z"/>
+ </defs>
+ <g transform="translate(47 95) rotate(-10 215 212)">
+  <use xlink:href="#folderShape" fill="url(#folder)" filter="url(#shadow)"/>
+  <path d="M4 46H425M4 49H425M4 411H425" stroke="#9f2924" opacity=".35"/>
+  <path d="M4 47H425M4 50H425M4 412H425" stroke="#ffbf91" opacity=".65"/>
+  <rect x="12" y="9" width="133" height="22" rx="2" fill="#ffead3"/>
+  <g font-family="sans-serif" font-weight="600" font-size="10" fill="#742f2a" letter-spacing="2"><text x="25" y="24">SACRAMENTO</text></g>
+ </g>
+ <g filter="url(#shadow)">
+  <rect x="155" y="58" width="355" height="424" transform="rotate(-4 332 270)" fill="#fee3bd"/>
+  <rect x="160" y="54" width="355" height="430" fill="#f7e9cf" filter="url(#edge)"/>
+ </g>
+ <g transform="translate(179 48) rotate(8 180 220)">
+  <rect width="357" height="440" fill="url(#page)" filter="url(#shadow)"/>
+  <path d="M356 1H1V439" stroke="#fff"/>
+  <rect width="357" height="440" filter="url(#grain)" opacity=".12" style="mix-blend-mode:multiply"/>
+  <g transform="translate(35 37)">
+   <g fill="#7a2b3c" font-family="sans-serif" font-size="9" letter-spacing="2" font-weight="600"><text>DOCS-WE-PREP</text><text x="264">01</text></g>
+   <path d="M0 13H286" stroke="#7a2b3c" stroke-width="1.5"/>
+   <text y="60" fill="#442332" font-family="Georgia,serif" font-size="33" letter-spacing="-1">Court documents</text>
+   <g stroke="#bba68e" stroke-width="1"><path d="M0 83H286V150H0ZM193 83V150M0 116H193"/><path d="M10 96h40m-40 8h111m-111 25h37m-37 8h83" stroke-width="2.4"/></g>
+   <use xlink:href="#row" y="181"/><use xlink:href="#check" y="181"/>
+   <use xlink:href="#row" y="222"/><use xlink:href="#check" y="222"/>
+   <use xlink:href="#row" y="263"/><use xlink:href="#check" y="263"/>
+   <path d="M0 334H180M0 364H286" stroke="#a48c7f"/>
+   <path d="M5 321C24 305 27 289 22 292C18 296 6 338 20 328S42 299 36 306S23 344 44 321S57 339 68 323S56 326 75 326S90 287 86 302S70 332 101 322L141 311" stroke="#633448" stroke-width="1.6"/>
+   <path d="M206 172h96v87h-96z" fill="#ffd471" filter="url(#edge)" transform="rotate(-9 248 218)"/>
+   <path d="M225 201l55-9m-52 23l53-10m-51 23l32-6" stroke="#a96b3f" opacity=".8" stroke-width="2"/>
+  </g>
+  <g transform="translate(265 -12)" filter="url(#edge)" stroke="url(#gold)" stroke-width="4">
+   <path d="M0 25V12Q0 0 13 0Q26 0 26 12V69Q26 78 16 78Q6 78 6 69V24Q6 17 13 17Q20 17 20 24V62" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g transform="translate(579 186) rotate(32)">
+  <path d="M5 12H30V268L18 318L5 268Z" fill="#3c1127" opacity=".2" filter="url(#shadow)"/>
+  <g filter="url(#edge)">
+   <path d="M0 5Q0 0 13 0T26 5V142H0Z" fill="url(#wine)"/>
+   <path d="M2 137H24V243L21 267H5L2 243Z" fill="url(#wine)"/>
+   <path d="M0 11H26V15H0ZM-1 128H27V135H-1ZM0 137H26V140H0ZM2 237H24V241H2ZM4 263H22V269H4Z" fill="url(#gold)"/>
+   <path d="M5 12H11V94Q9 103 5 94Z" fill="url(#gold)"/>
+   <path d="M5 269H21L23 286Q19 291 13 309Q6 290 3 286Z" fill="url(#gold)"/>
+   <circle cx="13" cy="285" r="2" fill="#563025"/><path d="M13 285V309" stroke="#563025"/>
+  </g>
+ </g>
+</svg>
