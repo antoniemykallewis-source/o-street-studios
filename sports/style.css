@@ -67,7 +67,7 @@ svg {
 .brand,
 nav,
 .cta,
-.eyebrow,
+.home-track,
 footer .wrap {
   display: flex;
   align-items: center;
@@ -198,23 +198,25 @@ nav a:hover {
   padding-block: clamp(56px, 4.7vw, 104px) clamp(82px, 6vw, 124px);
   min-height: min(82vh, 58vw);
 }
-.eyebrow,
-.notice {
-  font-weight: 800;
-  font-size: clamp(13px, 0.95vw, 18px);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+.home-track {
+  gap: 14px;
+  font-size: clamp(16px, 1.2vw, 22px);
+  font-weight: 720;
+  letter-spacing: -0.01em;
 }
-.eyebrow {
-  gap: 12px;
+.home-track svg,
+.sport-icon {
+  width: clamp(60px, 5vw, 102px);
+  fill: none;
+  stroke: var(--orange);
+  stroke-width: 2.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
-.eyebrow:before {
-  content: '';
-  display: block;
-  width: 35px;
-  height: 12px;
-  transform: skewX(-28deg);
-  background: repeating-linear-gradient(to right, var(--orange) 0 6px, transparent 6px 11px);
+.home-track svg {
+  width: 3.15em;
+  stroke: currentColor;
+  stroke-width: 2.3;
 }
 h1,
 h2 {
@@ -506,11 +508,9 @@ footer p {
   .intro {
     position: relative;
   }
-  .hero .eyebrow {
-    position: absolute;
-    top: -0.7em;
-    left: 2px;
-    font-size: 12px;
+  .home-track {
+    font-size: 15px;
+    gap: 12px;
   }
   h1 {
     font-size: 20vw;

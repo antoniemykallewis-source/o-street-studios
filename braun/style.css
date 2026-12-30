@@ -5,13 +5,6 @@
   font-display: swap;
 }
 @font-face {
-  font-family: Newsreader;
-  src: url('assets/fonts/newsreader-italic.woff2') format('woff2');
-  font-weight: 200 800;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
   font-family: Instrument;
   src: url('assets/fonts/instrument-sans.woff2') format('woff2');
   font-weight: 400 700;
@@ -119,17 +112,11 @@ svg {
   align-items: center;
   gap: 16px;
   font-weight: 600;
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0;
   line-height: 1.3;
 }
-.eyebrow:before {
-  content: '';
-  height: 1px;
-  width: 38px;
-  background: currentColor;
-}
+
 .sr,
 .skip:not(:focus) {
   position: absolute;
@@ -280,11 +267,11 @@ nav {
 }
 h1 {
   letter-spacing: -0.035em;
-  font-size: clamp(80px, 8.7vw, 166px);
+  font-size: clamp(60px, 6.45vw, 136px);
   line-height: 0.96;
   margin: 34px 0 36px;
 }
-h1 i {
+h1 span {
   color: #fce8be;
 }
 .actions {
@@ -337,7 +324,7 @@ dialog .btn.solid:focus-visible {
 }
 .bottom small {
   color: #fffaf0eb;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 450;
   letter-spacing: 0.035em;
 }
@@ -832,17 +819,15 @@ dialog h3 {
     margin-bottom: 0;
   }
   h1 {
-    font-size: clamp(51px, 15.2vw, 92px);
+    font-size: clamp(44px, 12.8vw, 83px);
     margin: 26px 0 28px;
     line-height: 0.98;
   }
   .eyebrow {
-    font-size: 10.5px;
+    font-size: 13px;
     gap: 11px;
   }
-  .eyebrow:before {
-    width: 30px;
-  }
+
   .actions {
     gap: 10px;
   }
@@ -862,7 +847,7 @@ dialog h3 {
     gap: 10px;
   }
   .bottom small {
-    font-size: 11px;
+    font-size: 13px;
     letter-spacing: 0;
   }
   .gallery {
@@ -873,7 +858,7 @@ dialog h3 {
     height: 42px;
   }
   .count {
-    font-size: 12px;
+    font-size: 13px;
     gap: 7px;
     margin-right: 3px;
   }
@@ -1030,5 +1015,15 @@ dialog h3 {
   *:before {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .headline h1 {
+    max-width: 11ch;
+  }
+  .bottom small {
+    max-width: 14ch;
+    line-height: 1.35;
   }
 }
