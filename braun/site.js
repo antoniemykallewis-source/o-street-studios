@@ -25,17 +25,65 @@ document.addEventListener('keydown', (event) => {
 matchMedia('(min-width:891px)').addEventListener('change', () => setMenu(false))
 
 const dialog = find('dialog')
-document.querySelectorAll('[data-contact],[data-maintenance]').forEach((link) => {
-  link.addEventListener('click', (event) => {
-    if (!dialog.showModal) return
-    event.preventDefault()
-    const repair = link.hasAttribute('data-maintenance')
-    find('#office').hidden = repair
-    find('#repair').hidden = !repair
-    find('#dialog-title').textContent = repair ? 'Request a repair' : 'Get in touch'
-    dialog.showModal()
+const topic = find('#topic')
+const prompts = [
+  'Include the city, number of units and when you want management to start.',
+  'Include the location, type of work and target completion date.',
+  'Include the community’s location, number of homes and your board’s priorities.',
+]
+const contactEmail = find('#draft').href
+function setOwnerTopic() {
+  find('#question').textContent = prompts[topic.selectedIndex]
+  find('#draft').href =
+    contactEmail + '?subject=' + encodeURIComponent('Property inquiry — ' + topic.value)
+}
+topic.addEventListener('change', setOwnerTopic)
+const tasks = [...document.querySelectorAll('.tasks input')]
+function updateTasks() {
+  const count = tasks.filter((task) => task.checked).length
+  find('.taskbar output').textContent = count + ' of ' + tasks.length + ' ready'
+  find('#reset').disabled = !count
+}
+find('.tasks').addEventListener('change', updateTasks)
+find('#reset').addEventListener('click', () => {
+  tasks.forEach((task) => {
+    task.checked = false
   })
+  updateTasks()
+  tasks[0].focus()
 })
+const panels = {
+  contact: ['office', 'Get in touch'],
+  owner: ['office', 'Talk to Braun'],
+  maintenance: ['repair', 'Request a repair'],
+  checklist: ['checklist', 'Application checklist'],
+  pay: ['pay', 'Pay rent'],
+}
+for (const [mode, [id, title]] of Object.entries(panels)) {
+  document.querySelectorAll('[data-' + mode + ']').forEach((link) => {
+    link.setAttribute('aria-haspopup', 'dialog')
+    link.addEventListener('click', (event) => {
+      if (!dialog.showModal || event.metaKey || event.ctrlKey || event.shiftKey) return
+      event.preventDefault()
+      document.querySelectorAll('[data-panel]').forEach((panel) => {
+        panel.hidden = panel.id !== id
+      })
+      find('#owner-prep').hidden = mode !== 'owner'
+      if (mode === 'owner') {
+        const topics = [...document.querySelectorAll('.topics details')]
+        const open = topics.filter((item) => item.open)
+        if (open.length === 1) topic.selectedIndex = topics.indexOf(open[0])
+        setOwnerTopic()
+      } else {
+        find('#draft').href = contactEmail
+      }
+      find('#dialog-title').textContent = title
+      updateTasks()
+      dialog.showModal()
+      dialog.scrollTop = 0
+    })
+  })
+}
 dialog.querySelector('.close').addEventListener('click', () => dialog.close())
 dialog.addEventListener('click', (event) => {
   const box = dialog.getBoundingClientRect()

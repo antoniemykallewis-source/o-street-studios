@@ -20,25 +20,24 @@ document.addEventListener('keydown', (event) => {
   }
 })
 
-const topics = Array.from(document.querySelectorAll('.topics details'))
-// Native disclosures are usable without JS. On wide screens keep one panel in view.
-topics.forEach((topic) => {
-  topic.querySelector('summary').addEventListener('click', (event) => {
-    if (topic.open) {
-      if (wide.matches) event.preventDefault()
-      return
-    }
-    topics.forEach((other) => {
-      if (topic !== other) other.open = false
-    })
-    requestAnimationFrame(() => {
-      const rect = topic.getBoundingClientRect()
-      if (!wide.matches && (rect.top < 0 || rect.bottom > innerHeight)) {
-        topic.scrollIntoView({ block: 'start', behavior: reduce.matches ? 'instant' : 'smooth' })
-      }
+// Without a dialog each file opens in place as a native disclosure.
+const folder = document.querySelector('dialog')
+if (folder.showModal) {
+  const sheet = folder.querySelector('#contents')
+  document.querySelectorAll('.topics summary').forEach((tab) => {
+    tab.setAttribute('aria-haspopup', 'dialog')
+    tab.addEventListener('click', (event) => {
+      event.preventDefault()
+      const info = tab.nextElementSibling.cloneNode(true)
+      info.querySelector('h3').id = 'topic-title'
+      sheet.replaceChildren(info)
+      folder.showModal()
+      folder.scrollTop = 0
     })
   })
-})
-wide.addEventListener('change', () => {
-  if (wide.matches && !topics.some((item) => item.open)) topics[0].open = true
-})
+  folder.querySelector('.close').onclick = () => folder.close()
+  folder.addEventListener('click', (e) => {
+    if (e.target === folder) folder.close()
+  })
+  document.querySelector('#print').onclick = () => window.print()
+}

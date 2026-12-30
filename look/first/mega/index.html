@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mega Electrical | Independent lighting design study</title>
+<meta name="description" content="A fictional Sacramento studio with three interactive lighting zones. An independent visual concept.">
+<link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./switches.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <div class="wordmark"><img src="./assets/mark.svg" width="52" height="39" alt="">Mega Electrical</div>
+    <span class="city">Sacramento, California</span>
+    <button class="about" aria-haspopup="dialog" aria-controls="notes">About this study</button>
+  </header>
+  <main class="wrap" id="stage" data-lower="on" data-upper="on" data-outside="on">
+    <div class="copy">
+      <div class="label">Interactive lighting study</div>
+      <h1>Light the <br>building<span>.</span></h1>
+      <p>Flip a switch to see how light moves through this imagined Sacramento studio.</p>
+    </div>
+    <figure>
+    <svg viewBox="0 0 900 810" role="img" aria-labelledby="scene-title scene-description">
+      <title id="scene-title">An illustrated two-story studio at night</title>
+      <desc id="scene-description">The controls independently change the lighting on the ground floor, upstairs and around the outside of this fictional building.</desc>
+      <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+          <stop stop-color="#3d4b54"/><stop offset="1" stop-color="#172026"/>
+        </linearGradient>
+        <linearGradient id="roof" x1="0" y1="0" x2="1" y2=".9">
+          <stop stop-color="#41515b"/><stop offset=".55" stop-color="#28343d"/><stop offset="1" stop-color="#18232a"/>
+        </linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+          <stop stop-color="#202d35"/><stop offset=".48" stop-color="#0f161b"/><stop offset="1" stop-color="#17232a"/>
+        </linearGradient>
+        <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+          <stop stop-color="#935126"/><stop offset=".15" stop-color="#d58433"/><stop offset=".72" stop-color="#ffbf4c"/><stop offset="1" stop-color="#ffdfa3"/>
+        </linearGradient>
+        <linearGradient id="spill" x1="0" y1="0" x2="0" y2="1">
+          <stop stop-color="#ffbf54" stop-opacity=".65"/><stop offset=".94" stop-color="#dc7229" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="lamp">
+          <stop stop-color="#fff6c2"/><stop offset=".28" stop-color="#ffb13e"/><stop offset="1" stop-color="#ff9415" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="grid" width="60" height="30" patternUnits="userSpaceOnUse">
+          <path d="m0 0 60 30m0-30L0 30" stroke="#8ab3cd" stroke-opacity=".19" fill="none" stroke-width=".95"/>
+        </pattern>
+        <pattern id="slat" width="9" height="8" patternUnits="userSpaceOnUse">
+          <rect width="9" height="8" fill="#26343c"/><path d="M1 0v8" stroke="#50636c" stroke-width="2"/><path d="M7 0v8" stroke="#131a21" stroke-width="3"/>
+        </pattern>
+        <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+          <feGaussianBlur stdDeviation="10"/>
+        </filter>
+        <g id="window">
+          <rect width="74" height="123" fill="url(#glass)"/>
+          <g class="light">
+            <rect width="74" height="123" fill="url(#sun)"/>
+            <path d="M0 0h74v25H0zM0 85l74 32v6H0z" fill="#703715" opacity=".24"/>
+            <ellipse cx="37" cy="35" rx="36" ry="29" fill="url(#lamp)"/>
+            <path d="M37 0v34" stroke="#3f2d20" stroke-width="2"/>
+            <path d="M26 39h22l-8-9h-6z" fill="#452e20"/>
+            <rect x="26" y="38" width="22" height="4" rx="2" fill="#fff4c3"/>
+          </g>
+          <path d="M45 0 0 99v22L55 0zm23 0L11 123h22L74 29V0z" fill="white" opacity=".075"/>
+          <path d="M0 18h74M1 0v123" fill="none" stroke="#182027" stroke-width="4"/>
+          <rect width="74" height="123" fill="none" stroke="#111920" stroke-width="6"/>
+        </g>
+        <g id="bank">
+          <use href="#window"/><use x="74" href="#window"/><use x="148" href="#window"/><use x="222" href="#window"/>
+          <path d="M22 94h101v6H22zm10 6h5v23h-5zm76 0h5v23h-5zM181 94h109v7H181zm8 6h5v23h-5zm90 0h5v23h-5z" fill="#272321" opacity=".85"/>
+          <path d="M54 72h28v16H54zm11 14h6v9h-6zm166-10h25v14h-25zm9 12h5v7h-5z" fill="#1e2322"/>
+          <rect width="296" height="123" fill="none" stroke="#50606a" stroke-width="1.6"/>
+        </g>
+        <g id="column">
+          <path d="M0 0h16v147H0z" fill="url(#wall)" stroke="#5e707a"/>
+          <path d="M4 0v146" stroke="#2b3a42" stroke-width="5"/>
+        </g>
+        <g id="bollard">
+          <ellipse class="light" cy="-1" rx="60" ry="25" fill="url(#lamp)" opacity=".7"/>
+          <path d="M-6 0v-42l6-3 6 3V0L0 3z" stroke="#72838b" fill="#141b20"/>
+          <path d="M-5-41v34l5 3v-34z" fill="#2b353b"/>
+          <rect x="-5" width="10" height="10" y="-36" fill="#4f5656"/>
+          <g class="light">
+            <circle cy="-31" r="26" fill="url(#lamp)"/>
+            <rect x="-5" width="10" height="10" y="-36" fill="#fff3c1"/>
+          </g>
+        </g>
+        <g id="vent">
+          <path d="m0 0 63-32 77 39-63 31z" stroke="#566671" fill="#18252d"/>
+          <path d="M0 0v-24l77 38v24z" fill="#44525b" stroke="#84919b"/>
+          <path d="M77 14l63-31V7L77 38z" fill="#162026" stroke="#657782"/>
+          <path d="m0-24 63-32 77 39-63 31z" fill="#34424b" stroke="#81919b"/>
+          <g transform="translate(70 -21) scale(1 .5)" fill="none" stroke="#647680" stroke-width="2">
+            <circle r="35" fill="#152029"/><circle r="29"/><circle r="22"/><circle r="14"/><path d="M-35 0h70M0-35v70m-24-10 48-50m-48 0 48 50"/>
+          </g>
+          <path d="M10-13 68 16M10-7l58 29" stroke="#1d2930" stroke-width="3"/>
+        </g>
+      </defs>
+      <!-- Pavement and paths to the three lighting zones -->
+      <path d="M0 318 450 93 900 318V620L520 810H380L0 620z" fill="url(#grid)" opacity=".62"/>
+      <path d="M24 512 450 299l426 213-426 213z" fill="#1b262d" stroke="#667a83" stroke-width="1.5"/>
+      <path d="M24 512 450 299l426 213-426 213z" fill="url(#grid)"/>
+      <g fill="none" stroke="#516871" stroke-width="1.4" stroke-dasharray="7 7">
+        <path d="M49 236v315l380 190M852 236v315L474 740M38 227l196-98m632 98-196-98"/>
+        <path d="M63 213 456 17l379 190" opacity=".65"/>
+      </g>
+      <g class="lower">
+        <path class="light" d="M119 486 450 652v47L66 513zM450 652l330-165 56 25-386 187z" fill="url(#spill)" filter="url(#blur)"/>
+        <path class="light" d="M114 484 447 650l-68 74L17 551zM451 650l334-167 89 71-358 166z" fill="url(#spill)" opacity=".43"/>
+      </g>
+      <g class="outside">
+        <use href="#bollard" x="70" y="519"/><use href="#bollard" x="830" y="519"/>
+      </g>
+      <!-- Concrete plinth and first story -->
+      <path d="M103 513v13l347 173 347-173v-13L450 685z" fill="url(#wall)" stroke="#73828a"/>
+      <path d="M103 513 450 339l347 174-347 173z" fill="#404d55" stroke="#7a8992"/>
+      <g class="lower">
+        <g transform="matrix(1 .5 0 1 110 362)">
+          <rect width="340" height="148" fill="#19242c"/>
+          <use href="#bank" x="21" y="14"/><use href="#column"/><use href="#column" x="324"/>
+        </g>
+        <g transform="matrix(1 -.5 0 1 450 532)">
+          <rect width="340" height="148" fill="#19242c"/>
+          <g transform="translate(21 14)">
+            <use href="#window"/><use x="74" href="#window"/><use x="148" href="#window"/><use x="222" href="#window"/>
+            <rect width="296" height="123" fill="none" stroke="#50606a" stroke-width="1.6"/>
+          </g>
+          <use href="#column"/><use href="#column" x="324"/>
+          <rect x="92" y="29" width="153" height="116" stroke="#0c141a" stroke-width="6" fill="#15232c" fill-opacity=".24"/>
+          <path d="M168 29v117M156 80v21m25-21v21" stroke="#172127" stroke-width="6"/>
+          <path d="M155 80v21m25-21v21" stroke="#ddd1ac" stroke-width="2"/>
+        </g>
+      </g>
+      <path d="m536 647 167-84 26 13-167 84z" stroke="#74858d" fill="#485862"/>
+      <path d="m562 660 167-84v9l-167 84-26-13v-9z" fill="#1b262c" stroke="#72818a"/>
+      <!-- Cantilever deck -->
+      <path d="M90 341v21l360 180 360-180v-21L450 521z" fill="url(#wall)" stroke="#7c8e98"/>
+      <path d="M90 341 450 161l360 180-360 180z" fill="url(#roof)" stroke="#85959d"/>
+      <path d="M90 341 450 161l360 180-360 180z" fill="url(#grid)"/>
+      <g class="outside">
+        <path class="light" d="m95 350 355 178 355-178" fill="none" stroke="#ffbd57" stroke-width="4"/>
+      </g>
+      <!-- Upper floor, facade and parapet -->
+      <g class="upper">
+        <g transform="matrix(1 .5 0 1 160 209)">
+          <rect width="290" height="145" fill="#1d282e"/>
+          <use href="#bank" transform="translate(11 12) scale(.90 1)"/>
+          <path d="M16 11h239" stroke="#81969d" stroke-width="2"/>
+        </g>
+        <g transform="matrix(1 -.5 0 1 450 354)">
+          <rect width="290" height="145" fill="url(#slat)" stroke="#798b94"/>
+          <use href="#window" x="206" y="12"/>
+          <path d="M10 40h188v70H10z" fill="#12191e" stroke="#5a6d76"/>
+          <text class="sign" x="104" y="94" text-anchor="middle">MEGA</text>
+        </g>
+      </g>
+      <path d="m142 186 308 154 308-154v21L450 361 142 207z" fill="url(#wall)" stroke="#8b9da5"/>
+      <path d="M142 186 450 32l308 154-308 154z" fill="url(#roof)" stroke="#9caeb7" stroke-width="1.6"/>
+      <path d="M162 186 450 42l288 144-288 144z" fill="#1a252c" stroke="#71828d"/>
+      <path d="M174 193 450 55l276 138-276 137z" fill="url(#grid)"/>
+      <g fill="none" stroke="#67808e" stroke-width="2">
+        <path d="m312 122 274 138m-209-171 275 137m-397-68 277 138"/>
+      </g>
+      <use href="#vent" x="398" y="128"/>
+      <use href="#vent" x="313" y="170"/>
+      <g class="outside">
+        <path class="light" d="M145 195 450 347l305-152" stroke="#ffd17b" stroke-width="3" fill="none"/>
+        <use href="#bollard" x="193" y="582"/><use href="#bollard" x="333" y="650"/>
+        <use href="#bollard" x="498" y="687"/><use href="#bollard" x="767" y="553"/>
+      </g>
+      <g class="traces" fill="none" stroke-width="3.3" stroke-linejoin="round">
+        <g class="lower"><path d="M0 658h108l63 32-55 28 130 65 151-76V638"/><circle cx="397" cy="638" r="7"/></g>
+        <g class="upper"><path d="M0 690h84l-56 28 169 84h208l45-23V386"/><circle cx="450" cy="386" r="7"/></g>
+        <g class="outside"><path d="M900 666H780l-159 80-123-62"/><circle cx="498" cy="684" r="7"/></g>
+      </g>
+    </svg>
+    </figure>
+    <section class="controls" aria-label="Lighting controls" hidden>
+      <div class="rail">
+        <span id="status" role="status">3 of 3 zones on</span>
+        <button class="master" type="button">All off</button>
+      </div>
+      <div class="switchboard">
+        <button role="switch" aria-checked="true" data-zone="lower">
+          <span class="hardware" aria-hidden="true"><i></i></span>
+          Ground floor
+          <small aria-hidden="true">On</small>
+        </button>
+        <button role="switch" aria-checked="true" data-zone="upper">
+          <span class="hardware" aria-hidden="true"><i></i></span>
+          Upstairs
+          <small aria-hidden="true">On</small>
+        </button>
+        <button role="switch" aria-checked="true" data-zone="outside">
+          <span class="hardware" aria-hidden="true"><i></i></span>
+          Exterior
+          <small aria-hidden="true">On</small>
+        </button>
+      </div>
+    </section>
+    <noscript>Enable JavaScript to try the switches.</noscript>
+  </main>
+  <footer class="wrap"><span>Independent design concept</span><span>Fictional building. No contracting services offered.</span></footer>
+  <dialog id="notes" aria-labelledby="heading">
+    <form method="dialog"><button aria-label="Close study notes" autofocus>Close</button></form>
+    <h2 id="heading">About this study</h2>
+    <p>This independent concept explores a visual identity for Mega Electrical, a business listed in Sacramento’s city tax records at 3112 O Street, Suite 18.</p>
+    <p>The illustrated studio is fictional. It does not represent the building at that address, a client project or an electrical plan.</p>
+    <p>This unofficial study has no affiliation with the business. It makes no claims about licensing or services and does not accept inquiries.</p>
+    <a href="https://www.arcgis.com/home/item.html?id=f4ee567a01fb4b1d95303c8446a999fa">Sacramento business tax data</a>
+    <a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">California contractor license lookup</a>
+  </dialog>
+</body>
+</html>

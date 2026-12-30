@@ -42,9 +42,9 @@
     <a class="skip" href="#main">Skip to content</a>
     <header id="home">
       <nav class="wrap" aria-label="Main navigation">
-        <a class="brand" href="#home" aria-label="Braun Property Services home">
+        <a class="brand" href="#home">
           <svg aria-hidden="true"><use href="#mark" /></svg
-          ><span>Braun<small>Property Services</small></span>
+          ><span>Braun <small>Property Services</small></span>
         </a>
         <div class="navlinks" id="navigation">
           <a href="#owners">For owners</a>
@@ -53,7 +53,9 @@
           <a href="#about">About Braun</a>
         </div>
         <a href="#contact" class="contact" data-contact
-          >Get in touch <svg class="up"><use href="#arrow" /></svg
+          >Contact Braun
+          <svg class="receiver" viewBox="0 0 24 24">
+            <path d="M6 3h3l2 5-3 3q1.5 4 5 5l3-3 5 2v3q0 3-4 3C10 21 3 14 3 7q0-4 3-4Z" /></svg
         ></a>
         <button
           type="button"
@@ -75,23 +77,19 @@
           /></picture>
           <picture
             ><source media="(max-width:650px)" srcset="assets/photos/porch-mobile.webp" />
-            <img src="assets/photos/porch.webp" alt=""
+            <img fetchpriority="low" src="assets/photos/porch.webp" alt=""
           /></picture>
           <picture
             ><source media="(max-width:650px)" srcset="assets/photos/terrace-mobile.webp" />
-            <img src="assets/photos/terrace.webp" alt=""
+            <img fetchpriority="low" src="assets/photos/terrace.webp" alt=""
           /></picture>
         </div>
         <div class="wrap cover">
           <div class="headline">
-            <h1 id="title"><span>Sacramento</span><br />property management</h1>
+            <h1 id="title"><span>Sacramento</span><br />property<br />management</h1>
             <div class="actions">
-              <a class="btn" href="#rentals"
-                >Find a rental <svg><use href="#arrow" /></svg
-              ></a>
-              <a class="btn ghost" href="#owners"
-                >I own a property <svg><use href="#arrow" /></svg
-              ></a>
+              <a class="btn" href="#rentals">Find a rental</a>
+              <a class="btn ghost" href="#owners">I own a property</a>
             </div>
           </div>
           <div class="bottom">
@@ -112,18 +110,15 @@
       <section id="residents" aria-labelledby="resident-title">
         <div class="wrap quick">
           <h2 id="resident-title">Already a resident?</h2>
-          <a href="https://braunpropertyservicesllc.managebuilding.com/Resident/apps/portal"
-            ><svg class="symbol"><use href="#wallet" /></svg>Pay rent<svg class="up">
-              <use href="#arrow" /></svg
-          ></a>
+          <a data-pay href="https://braunpropertyservicesllc.managebuilding.com/Resident/apps/portal"
+            ><svg class="symbol" aria-hidden="true"><use href="#wallet" /></svg>Pay rent</a
+          >
           <a href="#maintenance" data-maintenance
-            ><svg class="symbol"><use href="#tool" /></svg>Request a repair<svg class="up">
-              <use href="#arrow" /></svg
-          ></a>
+            ><svg class="symbol" aria-hidden="true"><use href="#tool" /></svg>Request a repair</a
+          >
           <a href="https://braunpropertyservicesllc.managebuilding.com/Resident/apps/portal"
-            ><svg class="symbol"><use href="#key" /></svg>Resident portal<svg class="up">
-              <use href="#arrow" /></svg
-          ></a>
+            ><svg class="symbol" aria-hidden="true"><use href="#key" /></svg>Resident portal</a
+          >
         </div>
       </section>
       <section class="wrap spread" id="owners">
@@ -135,35 +130,35 @@
           />
         </div>
         <div class="copy">
-          <h2>What Braun manages</h2>
+          <h2>Property care<br />for owners</h2>
           <p>
-            From a single home in Land Park to an apartment building in Midtown, Braun helps owners find
-            tenants and take care of the spaces they rent.
+            Braun manages homes, apartments and mixed-use buildings across Sacramento, Yolo and Placer
+            counties. Choose a service to plan your first conversation.
           </p>
           <div class="topics">
             <details>
-              <summary>Residential &amp; commercial management</summary>
+              <summary>Leasing &amp; management</summary>
               <p>
-                Talk to Braun about leasing a house, managing several apartments or coordinating the needs
-                of shops and residents in a mixed-use building.
+                Is the space occupied or ready to lease? Tell Braun about the building, the number of
+                units and when you’d like a manager to take over.
               </p>
             </details>
             <details>
               <summary>Maintenance &amp; projects</summary>
               <p>
-                Bring the team a recurring repair or a larger improvement. Describe what’s happening at
-                the property and when the work needs to be done.
+                Braun coordinates property maintenance and improvement projects. Bring a description of
+                the work, your preferred timeline and any estimates you already have.
               </p>
             </details>
             <details>
               <summary>Homeowner associations</summary>
               <p>
-                For a conversation about HOA management, let Braun know how many homes are in your
-                community and which responsibilities your board wants help with.
+                For HOA management, share the number of homes in the community, your board’s priorities
+                and the date of your next meeting.
               </p>
             </details>
           </div>
-          <a class="btn solid" data-contact href="#contact"
+          <a class="btn solid" data-owner href="#contact"
             >Talk to a property manager <svg><use href="#arrow" /></svg
           ></a>
         </div>
@@ -173,8 +168,8 @@
           <div class="copy">
             <h2>Available rentals</h2>
             <p>
-              Check current rents, move-in dates and photos on Braun’s rental board. Already found a
-              place? Review the property’s requirements before applying.
+              Braun’s rental board has current prices, photos and move-in dates. Select a home there to
+              see the terms for that address.
             </p>
             <a
               class="btn"
@@ -182,8 +177,8 @@
               >Browse available rentals <svg class="up"><use href="#arrow" /></svg
             ></a>
             <div class="links">
-              <a href="https://www.braunpropertyservices.com/for-rent"
-                >Read rental guidelines <svg class="up"><use href="#arrow" /></svg
+              <a href="https://www.braunpropertyservices.com/for-rent" data-checklist
+                >Application checklist <svg><use href="#arrow" /></svg
               ></a>
               <a
                 href="https://braunpropertyservicesllc.managebuilding.com/Resident/rental-application/new"
@@ -201,24 +196,40 @@
         </div>
       </section>
       <section class="wrap about" id="about">
-        <h2>The team on O Street</h2>
-        <p>
-          Braun Property Services is based in Sacramento and serves owners and residents across
-          Sacramento, Yolo and Placer counties. Paul Villaluz Weubbe leads the team, from property
-          managers and leasing specialists to maintenance technicians.
-        </p>
-        <a class="textlink" href="https://www.braunpropertyservices.com/ourteam"
-          >Meet the team <svg class="up"><use href="#arrow" /></svg
-        ></a>
+        <img
+          class="etching"
+          src="assets/bungalow.svg"
+          width="720"
+          height="490"
+          alt="Original ink drawing of a bungalow between two elms"
+          fetchpriority="low"
+        />
+        <div>
+          <h2>The team on <br />O Street</h2>
+          <p>
+            Based in Sacramento, Braun’s team includes leasing specialists, property managers and
+            maintenance technicians. They serve neighborhoods from Land Park to West Sacramento.
+          </p>
+          <p>
+            Paul Villaluz Weubbe, principal broker, leads the team. Krystal, a broker associate,
+            oversees operations.
+          </p>
+          <a class="textlink" href="https://www.braunpropertyservices.com/ourteam"
+            >Meet the team <svg class="up"><use href="#arrow" /></svg
+          ></a>
+          <a class="textlink" href="https://www.braunpropertyservices.com/general-clean"
+            >Managed properties map <svg class="up"><use href="#arrow" /></svg
+          ></a>
+        </div>
       </section>
     </main>
     <footer id="contact">
       <div class="wrap">
         <div class="directory">
           <div>
-            <a class="brand" href="#home" aria-label="Braun Property Services home"
+            <a class="brand" href="#home"
               ><svg aria-hidden="true"><use href="#mark" /></svg
-              ><span>Braun<small>Property Services</small></span></a
+              ><span>Braun <small>Property Services</small></span></a
             >
           </div>
           <div>
@@ -234,7 +245,8 @@
           </div>
           <div>
             <h3>Contact Braun</h3>
-            <a href="tel:+19168224282">(916) 822-4282</a><br /><a href="mailto:braunproperties@gmail.com"
+            <a href="tel:+19168224282">(916) 822-4282</a><br /><a
+              href="mailto:braunproperties@gmail.com"
               >braunproperties@gmail.com</a
             >
           </div>
@@ -246,8 +258,8 @@
         <div class="notice">
           <span
             >Unofficial, independent design concept for Braun Property Services Corporation · DRE
-            #01865753.<br />Photos are illustrative. Applications and payments are handled on Braun’s own
-            systems.</span
+            #01865753.<br />Photos are illustrative. Applications and payments are handled on Braun’s
+            own systems.</span
           >
           <a href="https://www.braunpropertyservices.com/"
             >Official Braun website <svg class="up"><use href="#arrow" /></svg
@@ -257,9 +269,20 @@
     </footer>
     <dialog aria-labelledby="dialog-title">
       <button class="close" aria-label="Close dialog">×</button>
-      <p class="eyebrow">Braun Property Services</p>
+      <p class="eyebrow">
+        <svg aria-hidden="true" class="emblem"><use href="#mark" /></svg> Braun Property Services
+      </p>
       <h2 id="dialog-title">Get in touch</h2>
-      <div id="office">
+      <div id="office" data-panel>
+        <div id="owner-prep" hidden>
+          <label for="topic">What do you need help with?</label>
+          <select id="topic">
+            <option>Leasing and management</option>
+            <option>Maintenance and projects</option>
+            <option>Homeowner associations</option>
+          </select>
+          <p id="question" aria-live="polite"></p>
+        </div>
         <p>
           Call the Sacramento office Monday through Thursday from 9 am to 5 pm. Fridays are by
           appointment.
@@ -268,7 +291,7 @@
           <a href="tel:+19168224282"
             >(916) 822-4282<svg class="up"><use href="#arrow" /></svg
           ></a>
-          <a href="mailto:braunproperties@gmail.com"
+          <a id="draft" href="mailto:braunproperties@gmail.com"
             >braunproperties@gmail.com<svg class="up"><use href="#arrow" /></svg
           ></a>
           <a href="https://www.braunpropertyservices.com/contact"
@@ -276,7 +299,53 @@
           ></a>
         </div>
       </div>
-      <div id="repair" hidden>
+      <div id="checklist" hidden data-panel>
+        <p>
+          Before you apply, check these items against the listing and
+          <a class="policy" href="https://www.braunpropertyservices.com/for-rent"
+            >Braun’s rental policy</a
+          >.
+        </p>
+        <div class="tasks">
+          <label
+            ><input type="checkbox" />Check the rent, move-in date and property requirements.</label
+          >
+          <label><input type="checkbox" />Gather documents that verify income.</label>
+          <label><input type="checkbox" />Have rental and employment history ready.</label>
+          <label
+            ><input type="checkbox" />Plan a separate application for each adult who will live in the
+            home.</label
+          >
+        </div>
+        <div class="taskbar">
+          <output aria-live="polite">0 of 4 ready</output
+          ><button type="button" id="reset" disabled>Reset</button>
+        </div>
+        <a
+          class="btn solid"
+          href="https://braunpropertyservicesllc.managebuilding.com/Resident/rental-application/new"
+          >Start an application<svg class="up"><use href="#arrow" /></svg
+        ></a>
+        <small>Progress clears when you reload. Apply through Braun’s rental portal.</small>
+      </div>
+      <div id="pay" hidden data-panel>
+        <p>
+          Sign in to Braun’s resident portal to pay online. Keep your confirmation for your records.
+        </p>
+        <a
+          class="btn solid"
+          href="https://braunpropertyservicesllc.managebuilding.com/Resident/apps/portal"
+          >Pay through the portal<svg class="up"><use href="#arrow" /></svg
+        ></a>
+        <h3>Paying by check or money order?</h3>
+        <p>
+          Make it payable to Braun Property Services. Call the office to confirm where to deliver it.
+        </p>
+        <a class="textlink" href="tel:+19168224282"
+          >Call (916) 822-4282 <svg class="up"><use href="#arrow" /></svg
+        ></a>
+      </div>
+      <div id="repair" hidden data-panel>
         <p>Sign in to Braun’s resident portal to report a routine maintenance issue.</p>
         <a
           class="btn solid"

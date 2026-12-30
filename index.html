@@ -4,272 +4,193 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="theme-color" content="#ffffff" />
     <meta
       name="description"
-      content="Eight independent Sacramento web concepts, ready to explore on desktop and mobile."
+      content="Explore eight website redesigns by Vessel Archive in Sacramento. Compare original websites with working concepts on desktop and mobile."
     />
-    <title>O Street Studios · Sacramento design collection</title>
+    <meta property="og:title" content="Vessel Archive — O Street web design" />
+    <meta
+      property="og:description"
+      content="See the original and the new design side by side. Eight Sacramento projects."
+    />
+    <meta
+      property="og:image"
+      content="https://antoniemykallewis-source.github.io/o-street-studios/look/cover.jpg"
+    />
+    <title>Vessel Archive — Website redesigns</title>
+    <link rel="icon" href="./look/vessel.png" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./look/fonts/archivo.woff2" />
     <link rel="stylesheet" href="./look/gallery.css" />
-    <link rel="icon" href="look/o.svg" />
-    <script defer src="look/gallery.js"></script>
+    <script src="./look/gallery.js" defer></script>
   </head>
   <body>
+    <svg aria-hidden="true" style="display: none">
+      <symbol id="link" viewBox="0 0 24 24">
+        <path
+          d="m14 6 2-2a4.3 4.3 0 0 1 6 6l-5 5a4.3 4.3 0 0 1-6 0M10 18l-2 2a4.3 4.3 0 0 1-6-6l5-5a4.3 4.3 0 0 1 6 0"
+        />
+      </symbol>
+      <symbol id="next" viewBox="0 0 24 24"><path d="M2 12h19M13 3l9 9-9 9" /></symbol>
+      <symbol id="desktop" viewBox="0 0 24 24">
+        <rect x="1.5" y="3" width="21" height="14" rx="1.5" />
+        <path d="M12 18v3M6 21h12" />
+      </symbol>
+      <symbol id="mobile" viewBox="0 0 24 24">
+        <rect x="6" y="1.5" width="12" height="21" rx="1.7" />
+        <path d="M10.5 19.5h3" />
+      </symbol>
+      <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6" /></symbol>
+      <symbol id="tiles" viewBox="0 0 24 24">
+        <path d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z" fill="currentColor" stroke="none" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4" /></symbol>
+    </svg>
     <header>
-      <div><img src="./look/o.svg" alt="" width="41" height="41" /><span>Sacramento, CA</span></div>
-      <span>Independent design concepts</span>
-    </header>
-    <main>
-      <section>
-        <h1>O Street Studios</h1>
-        <p>
-          Eight website concepts for Sacramento businesses. Pick a design to try it or copy its link to share
-          just that site.
-        </p>
-      </section>
-      <div class="controls">
-        <h2>All designs <small>8</small></h2>
-        <div role="group" aria-label="Preview format">
-          <button id="desktop" aria-pressed="true">Desktop</button
-          ><button id="mobile" aria-pressed="false">Mobile</button>
+      <div class="page head">
+        <a
+          class="studio"
+          href="https://vessel-archive.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Vessel Archive studio website, opens in a new tab"
+          ><img src="look/wordmark.svg" alt="Vessel Archive" width="148" height="54"
+        /></a>
+        <div class="local">Sacramento, CA<time></time></div>
+        <div class="emblem" aria-hidden="true">
+          <div><img src="look/emblem.webp" width="640" height="760" alt="" /></div>
+        </div>
+        <div class="actions">
+          <button
+            class="share"
+            data-copy="pair"
+            aria-label="Copy comparison link"
+            title="Copy comparison link"
+          >
+            <svg><use href="#link" /></svg><span>Copy comparison</span>
+          </button>
+          <button class="index" aria-haspopup="dialog" aria-controls="catalog">
+            <svg><use href="#tiles" /></svg><span>Project index</span>
+          </button>
         </div>
       </div>
-      <div class="wall">
-        <article style="--accent: #452120">
-          <a href="./braun/" aria-label="Open Braun Property Services"
-            ><div class="sheet">
-              <img width="1040" height="625" src="./look/braun.webp" data-slug="braun" alt="" />
-            </div>
-            <h3>Braun Property Services</h3></a
-          >
-          <p>Go from a rental search to the resident portal.</p>
-          <button class="copy" aria-label="Copy Braun Property Services link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
+    </header>
+    <main class="page">
+      <div class="work">
+        <div class="summary">
+          <div class="intro" aria-live="polite" aria-atomic="true">
+            <h1>Braun Property Services</h1>
+            <p>One place to find a rental, ask about management or request a repair.</p>
+          </div>
+          <div class="formats" role="group" aria-label="Preview format">
+            <button data-device="desktop" aria-pressed="true">
+              <svg><use href="#desktop" /></svg>Desktop
+            </button>
+            <button data-device="mobile" aria-pressed="false">
+              <svg><use href="#mobile" /></svg>Mobile
+            </button>
+          </div>
+        </div>
+        <section class="spread" aria-label="Side by side comparison">
+          <article class="before">
+            <a target="_blank" rel="noopener noreferrer" href="https://www.braunpropertyservices.com/">
+              <div class="caption">
+                <h2>Original site</h2>
+                <span>Open site</span><svg><use href="#external" /></svg>
+              </div>
+              <div class="frame">
+                <img
+                  alt="Braun Property Services original homepage"
+                  width="1440"
+                  height="900"
+                  src="look/before/braun.webp"
+                  fetchpriority="high"
+                />
+              </div>
+            </a>
+          </article>
+          <article class="after">
+            <a target="_blank" rel="noopener noreferrer" href="./braun/">
+              <div class="caption">
+                <h2>Vessel concept</h2>
+                <span>Open concept</span><svg><use href="#external" /></svg>
+              </div>
+              <div class="frame">
+                <img
+                  alt="Braun Property Services redesign"
+                  width="1440"
+                  height="900"
+                  src="look/braun.webp"
+                  fetchpriority="high"
+                />
+              </div>
+            </a>
+          </article>
+        </section>
+        <div class="bar">
+          <div class="browse">
+            <button class="prev" aria-label="Previous project" title="Previous project">
+              <svg><use href="#next" /></svg>
+            </button>
+            <span class="count">01 <span>/ 08</span></span>
+            <button class="next" aria-label="Next project" title="Next project">
+              <svg><use href="#next" /></svg>
+            </button>
+          </div>
+          <button class="focus">
+            <svg><use href="#expand" /></svg>Enlarge
           </button>
-        </article>
-        <article style="--accent: #f65a2f">
-          <a href="./sports/" aria-label="Open Sacramento Sports Massage"
-            ><div class="sheet">
-              <img width="1040" height="625" src="./look/sports.webp" data-slug="sports" alt="" />
-            </div>
-            <h3>Sacramento Sports Massage</h3></a
-          >
-          <p>Follow the running track from training to recovery.</p>
-          <button class="copy" aria-label="Copy Sacramento Sports Massage link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
+          <button class="share" data-copy="design">
+            <svg><use href="#link" /></svg>Copy concept link
           </button>
-        </article>
-        <article style="--accent: #9f1c35">
-          <a href="./docs-we-prep/" aria-label="Open Docs-We-Prep"
-            ><div class="sheet">
-              <img
-                width="1040"
-                height="625"
-                src="./look/docs-we-prep.webp"
-                data-slug="docs-we-prep"
-                alt=""
-                loading="lazy"
-              />
-            </div>
-            <h3>Docs-We-Prep</h3></a
-          >
-          <p>Open a case folder to see what to bring to a first call.</p>
-          <button class="copy" aria-label="Copy Docs-We-Prep link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
-          </button>
-        </article>
-        <article style="--accent: #046459">
-          <a href="./ohana/" aria-label="Open Ohana Counseling"
-            ><div class="sheet">
-              <img
-                width="1040"
-                height="625"
-                src="./look/ohana.webp"
-                data-slug="ohana"
-                alt=""
-                loading="lazy"
-              />
-            </div>
-            <h3>Ohana Counseling</h3></a
-          >
-          <p>Explore a visit in English, Spanish or Japanese.</p>
-          <button class="copy" aria-label="Copy Ohana Counseling link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
-          </button>
-        </article>
-        <article style="--accent: #2245a1">
-          <a href="./new-story/" aria-label="Open New Story Psychology"
-            ><div class="sheet">
-              <img
-                width="1040"
-                height="625"
-                src="./look/new-story.webp"
-                data-slug="new-story"
-                alt=""
-                loading="lazy"
-              />
-            </div>
-            <h3>New Story Psychology</h3></a
-          >
-          <p>Compare first-visit details, fees and insurance options.</p>
-          <button class="copy" aria-label="Copy New Story Psychology link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
-          </button>
-        </article>
-        <article style="--accent: #9c661c">
-          <a href="./mega/" aria-label="Open Mega Electrical"
-            ><div class="sheet">
-              <img width="1040" height="625" src="./look/mega.webp" data-slug="mega" alt="" loading="lazy" />
-            </div>
-            <h3>Mega Electrical</h3></a
-          >
-          <p>Switch on three zones inside an illustrated studio.</p>
-          <button class="copy" aria-label="Copy Mega Electrical link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
-          </button>
-        </article>
-        <article style="--accent: #0b3356">
-          <a href="./teresa/" aria-label="Open Teresa Upton"
-            ><div class="sheet">
-              <img
-                width="1040"
-                height="625"
-                src="./look/teresa.webp"
-                data-slug="teresa"
-                alt=""
-                loading="lazy"
-              />
-            </div>
-            <h3>Teresa Upton</h3></a
-          >
-          <p>Prepare a personal checklist for a first conversation.</p>
-          <button class="copy" aria-label="Copy Teresa Upton link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
-          </button>
-        </article>
-        <article style="--accent: #784766">
-          <a href="./harmony/" aria-label="Open Harmony Massage"
-            ><div class="sheet">
-              <img
-                width="1040"
-                height="625"
-                src="./look/harmony.webp"
-                data-slug="harmony"
-                alt=""
-                loading="lazy"
-              />
-            </div>
-            <h3>Harmony Massage</h3></a
-          >
-          <p>Set the session clock to compare appointment lengths.</p>
-          <button class="copy" aria-label="Copy Harmony Massage link">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-width="1.6"
-              width="21"
-              height="21"
-              aria-hidden="true"
-            >
-              <rect x="8" y="8" width="13" height="13" rx="2" />
-              <path d="M4 15H3V5Q3 3 5 3H15V4" /></svg
-            ><span>Copy link</span>
-          </button>
-        </article>
+        </div>
       </div>
-      <div id="feedback" role="status"></div>
+      <nav class="strip" aria-label="Select project"></nav>
+      <noscript
+        ><p>Select another concept</p>
+        <a href="sports/">Sports Massage</a> / <a href="docs-we-prep/">Docs-We-Prep</a> /
+        <a href="ohana/">Ohana</a> / <a href="new-story/">New Story</a> /
+        <a href="harmony/">Harmony</a> / <a href="teresa/">Teresa</a> /
+        <a href="mega/">Mega</a></noscript
+      >
     </main>
-    <footer>
+    <footer class="page">
+      <p>O Street, Sacramento</p>
       <p>
-        These are independent proposals. Each business retains its own name and identity. Confirm details with
-        the business before making plans.
+        Independent design studies by
+        <a href="https://vessel-archive.com/" rel="noopener noreferrer" target="_blank"
+          >Vessel Archive</a
+        >.
       </p>
-      <a href="#">Back to top</a>
     </footer>
+    <dialog id="catalog" aria-labelledby="catalog-title">
+      <div class="top">
+        <h2 id="catalog-title">Project index</h2>
+        <button aria-label="Close project index" autofocus data-exit>
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div class="list"></div>
+    </dialog>
+    <dialog id="viewer" aria-labelledby="view-title">
+      <div class="top">
+        <h2 id="view-title">Braun Property Services</h2>
+        <button autofocus data-exit aria-label="Close enlarged view">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div class="pic"><img alt="" /></div>
+      <div class="pick">
+        <div class="formats" role="group" aria-label="Select version">
+          <button data-version="0">Original site</button
+          ><button data-version="1">Vessel concept</button>
+        </div>
+        <a target="_blank" rel="noopener noreferrer"
+          ><span>Open</span><svg><use href="#external" /></svg
+        ></a>
+      </div>
+    </dialog>
+    <div role="status" id="feedback"></div>
   </body>
 </html>

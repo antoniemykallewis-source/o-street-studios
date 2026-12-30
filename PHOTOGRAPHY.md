@@ -13,16 +13,30 @@ Commercial buildings, rooms and people shown in stock images are illustrative. T
 
 ## Sacramento Sports Massage
 
-[Pexels license](https://www.pexels.com/license/)
+The practice’s own website supplies the [treatment photo](https://sacsportsmassage.com/wp-content/uploads/2017/03/sportsmassageinsacramento2.jpg), [studio detail](https://sacsportsmassage.com/wp-content/uploads/2017/03/martin-steiner-contact-1024x538-1.jpg) and [portrait of Martin Steiner](https://sacsportsmassage.com/team/martin-steiner/). The treatment image is illustrative.
 
-- Mathias Reding, [Runner’s Legs in Motion on City Street](https://www.pexels.com/photo/runner-s-legs-in-motion-on-city-street-33995258/) for the lead photo.
-- Funkcinės Terapijos Centras, [Physiotherapist Massaging Knee and Leg](https://www.pexels.com/photo/physiotherapist-massaging-knee-and-leg-20860603/) for the approach section.
-- Jan van der Wolf, [Bend of Athletic Track](https://www.pexels.com/photo/bend-of-athletic-track-19190279/) for the quotation.
+The running and track images are from [Pexels](https://www.pexels.com/license/).
+
+- Mathias Reding, [runner in motion](https://www.pexels.com/photo/runner-s-legs-in-motion-on-city-street-33995258/) and [urban running scene](https://www.pexels.com/photo/dynamic-black-and-white-urban-running-scene-33995240/).
+- Jan van der Wolf, [bend of an athletic track](https://www.pexels.com/photo/bend-of-athletic-track-19190279/).
 
 ## Harmony Massage
 
-[Unsplash license](https://unsplash.com/license)
+The treatment images are published on [Harmony’s homepage](https://harmonysacramento.com/). They show [upper back work](https://harmonysacramento.com/wp-content/uploads/2023/06/img_4722-1.jpg), [leg work](https://harmonysacramento.com/wp-content/uploads/2023/06/img_4730-1.jpg), [head support](https://harmonysacramento.com/wp-content/uploads/2023/06/img_4745-1.jpg) and [scalp work](https://harmonysacramento.com/wp-content/uploads/2023/06/main-photo-hm-2.jpg). [Shannon Reagan with her cat](https://harmonysacramento.com/about-me/) appears in her biography. No identities are assumed for the people pictured in the treatment scenes.
 
-- [Stones](https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=1660&q=85)
-- [Hands](https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=1700&q=85)
-- [Oil](https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1600&q=84)
+## Business-specific material
+
+- [Ajay Casey Reed](https://www.ajayreed.com/), portrait from New Story Psychology.
+- [Mandy Flores](https://docsweprep.com/about-us/), portrait from the firm's biography.
+- [Elvira Abe and Takeshi Abe](https://ohana-counseling.weebly.com/meet-the-therapists.html), portraits from the practice biographies.
+- The Vessel Archive wordmark and chrome emblem are studio assets from [Vessel Archive](https://vessel-archive.com/). The favicon is from the studio's launch playbook.
+- Desktop and narrow-screen captures under look/before are references to the original sites linked beside the proposals. The Harmony mobile image is a narrow-screen render of the saved homepage. Teresa Upton and Mega Electrical show earlier design concepts from this repository because no dedicated sites could be confirmed.
+
+Rights remain with the respective owners. These are independent design studies. Confirm permission to use business materials, including portraits, before any official launch.
+
+## New Story and Teresa Upton
+
+The additional [Pexels](https://www.pexels.com/license/) photos are illustrative. They do not show an identifiable practice location or client.
+
+- New Story uses [studio](https://www.pexels.com/photo/woman-in-gray-sleepwear-sitting-on-the-floor-holding-a-paintbrush-6932529/), [palette](https://www.pexels.com/photo/a-person-holding-a-brush-and-palette-with-colorful-paint-6933319/), [studio window](https://www.pexels.com/photo/potted-plants-on-windowsill-in-art-workshop-6044259/), [watercolor](https://www.pexels.com/photo/person-drawing-an-artwork-7858887/), and [paintbrushes](https://www.pexels.com/photo/brushes-in-bucket-by-window-8381900/).
+- Teresa’s page uses a [photograph by KoolShooters](https://www.pexels.com/photo/a-woman-having-a-massage-6628611/). It illustrates lower back work. It does not depict Teresa or her practice.

@@ -8,7 +8,7 @@
 <g id="leaf"><path d="M0 0Q-78-42-67-168-5-119 0 0Z" fill="currentColor"/><path d="M-2-2Q-39-84-59-144" stroke="#9fcaa0" stroke-width="2"/></g>
 <g id="bird"><path d="M0 0L101 47 153 45 204 17 145 77 69 70Z" fill="#eadbb8"/><path d="M204 17L234 17 215 23 145 77Z" fill="#fff8dc"/><path d="M213 17H234L258 40Z" fill="#d28148"/><path d="M91 58L85 145 164 53Z" fill="#d2b796"/><path d="M144 72L154-63 73 47Z" fill="#fff9e4"/><path d="M128 59L154-63 144 72Z" fill="#e5c8a1"/><path d="M0 0L119 70 69 70Z" fill="#fff9e4"/></g>
 </defs>
-<style>@media(prefers-reduced-motion:no-preference){.float{animation:glide 9s ease-in-out infinite alternate}.float:nth-of-type(even){animation-delay:-5s}@keyframes glide{to{transform:translate(-14px,13px)}}}</style>
+<style>@media(prefers-reduced-motion:no-preference){.float{animation:glide 4s ease-in-out forwards}.float:nth-of-type(even){animation-delay:-1s}@keyframes glide{to{transform:translate(-14px,13px)}}}</style>
 <g clip-path="url(#edge)">
 <path fill="#aad5cf" d="M0 0H900V790H0Z"/>
 <circle cx="574" cy="245" r="142" fill="#f7a46a"/>

@@ -23,7 +23,7 @@
           <span>Sacramento<br />Sports Massage</span>
         </a>
         <nav aria-label="Main">
-          <a href="#massage">Sports massage</a>
+          <a href="#massage">Your session</a>
           <a href="#martin">Meet Martin</a>
           <a href="#location">Location</a>
         </nav>
@@ -51,23 +51,20 @@
         </svg>
         <div class="wrap lead">
           <div class="intro">
-            <div class="home-track">
-              <svg aria-hidden="true" viewBox="0 0 72 38">
-                <g transform="translate(11 0) skewX(-23)">
-                  <rect x="1" y="2" width="63" height="34" rx="17"/>
-                  <rect x="6" y="7" width="53" height="24" rx="12"/>
-                  <rect x="11" y="12" width="43" height="14" rx="7"/>
-                  <path d="M39 26v10M44 26v10M25 2v10"/>
-                </g>
-              </svg>
-              Sacramento, California
-            </div>
             <h1>Back in<br /><em>stride.</em></h1>
-            <p>Sports massage with Martin Steiner for the miles you run and the hours you sit.</p>
-            <a class="cta" href="#visit"
-              >Request a session
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8" /></svg>
-            </a>
+            <p>Sports massage with Martin Steiner on O Street in Sacramento.</p>
+            <div class="start">
+              <a class="cta" href="https://sacsportsmassage.com/contact/"
+                >Request a session
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8" /></svg>
+              </a>
+              <a class="direct" href="tel:+19162160075">
+                <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+                  <path d="m8 10 2-2-2-5H4c-3 3 0 10 4 14s11 6 13 3v-4l-5-2-2 2c-2-1-5-4-6-6Z" />
+                </svg>
+                (916) 216-0075
+              </a>
+            </div>
           </div>
           <span class="notice">Independent design concept</span>
         </div>
@@ -75,108 +72,134 @@
 
       <section class="wrap section treatment" id="massage">
         <div class="info">
-          <svg class="sport-icon" aria-hidden="true" viewBox="0 0 76 52">
-            <path d="M3 38c5-5 5-13 6-22 5 0 7 7 15 7s11-6 13-13l10 5c3 7 8 10 19 13 5 1 7 4 7 8v4c-5 5-20 6-31 5L4 43Z"/>
-            <path d="M4 37h25c9 0 15 4 27 2l16-4M8 24c5 0 11 7 12 13m17-19 9-6m-3 11 7-5m0 9 6-5M3 9h19M13 4h15"/>
-          </svg>
-          <h2>Sports massage</h2>
+          <h2>Where do you<br />feel it?</h2>
           <p>
-            Where do you feel tension, and when does it show up? A long run, a desk job and a day spent
-            on your feet can all give Martin a starting point.
+            Tell Martin when the tightness starts. A familiar movement can help you explain where you’d
+            like him to focus.
           </p>
-          <details name="focus" open>
-            <summary>During training</summary>
+          <details name="focus" data-shot="recovery" open>
+            <summary><span aria-hidden="true">01</span>After a workout</summary>
             <p>
-              Tell Martin what you’re training for and what changes as you get tired. A calf that
-              tightens near the end of a run is a useful detail to bring up.
+              What still feels stiff the next morning? Think about getting out of a chair or walking
+              downstairs as well as the exercises you did at the gym.
             </p>
           </details>
-          <details name="focus">
-            <summary>Between workouts</summary>
+          <details name="focus" data-shot="run">
+            <summary><span aria-hidden="true">02</span>On a long run</summary>
             <p>
-              Talk through the movements that still feel stiff on a rest day. Martin’s approach
-              considers how different muscle groups work together.
+              Does your calf tighten in the first mile or only after a hill? Tell Martin when it starts
+              and whether changing pace makes a difference.
             </p>
           </details>
-          <details name="focus">
-            <summary>After hours at a desk</summary>
+          <details name="focus" data-shot="work">
+            <summary><span aria-hidden="true">03</span>At your desk</summary>
             <p>
-              You don’t have to play a sport to book a session. Repetitive tasks and long periods in one
-              position are part of Martin’s work, too.
+              When do your shoulders start to creep up toward your ears? Think about the task you’re
+              doing and how long you’ve been in that position.
             </p>
           </details>
         </div>
-        <img
-          class="therapy"
-          src="./assets/treatment.webp"
-          width="1250"
-          height="833"
-          loading="lazy"
-          alt="Close-up of hands working around a bent knee"
-        />
+        <div class="sequence" aria-hidden="true">
+          <img
+            class="current"
+            data-still="recovery"
+            src="./assets/pressure.webp"
+            width="1600"
+            height="1053"
+            loading="lazy"
+            alt=""
+          />
+          <img
+            data-still="run"
+            src="./assets/pace.webp"
+            width="1200"
+            height="1800"
+            loading="lazy"
+            alt=""
+          />
+          <img
+            data-still="work"
+            src="./assets/studio.webp"
+            width="1024"
+            height="538"
+            loading="lazy"
+            alt=""
+          />
+          <div class="race-number">
+            <span>01</span>
+          </div>
+        </div>
       </section>
 
       <section class="coach" id="martin">
         <div class="wrap section">
           <div class="coach-text">
-            <svg class="sport-icon" aria-hidden="true" viewBox="0 0 76 52">
-              <circle cx="52" cy="8" r="5.5"/>
-              <path d="m22 20 7-8 15 3 6 10 13-5m-19-5L30 30l13 5-8 14m-5-19-14 11-13-7m4-20h11M3 21h12m-4 6h9"/>
-            </svg>
+            <div class="steiner">
+              <img
+                src="./assets/martin.webp"
+                width="1024"
+                height="683"
+                alt="Martin Steiner in his massage studio"
+                loading="lazy"
+              />
+            </div>
             <h2>Martin Steiner</h2>
             <p>
-              Sports massage therapist Martin Steiner combines hands-on work with education about movement. He helps
-              clients notice patterns of tension in everyday life, from lifting at work to getting back
-              into a favorite sport.
+              Martin combines sports massage with practical lessons about how your muscles work
+              together. He looks at the movements you repeat every day, whether you’re adding miles to a
+              training plan or working at a keyboard.
             </p>
             <a class="text-link" href="https://sacsportsmassage.com/team/martin-steiner/"
               >Read Martin’s full bio</a
             >
           </div>
           <figure>
-            <img
-              src="./assets/track.webp"
-              alt="The curve of a running track"
-              width="1450"
-              height="967"
-              loading="lazy"
-            />
-            <blockquote>
+            <img src="./assets/track.webp" alt="" width="1450" height="967" loading="lazy" />
+            <blockquote cite="https://sacsportsmassage.com/team/martin-steiner/">
               “My passion is educating you on how to care for your specific muscular imbalances.”
             </blockquote>
-            <figcaption>Martin Steiner</figcaption>
+            <figcaption>Martin Steiner, sports massage therapist</figcaption>
           </figure>
         </div>
       </section>
 
       <section class="wrap section visit" id="visit">
         <div>
-          <svg class="sport-icon" aria-hidden="true" viewBox="0 0 76 52">
-            <circle cx="40" cy="29" r="20"/>
-            <path d="M40 9V3m-6 0h12m9 12 5-5m-3-2 6 5M40 14v3m0 24v3m-15-15h3m24 0h3m-23-8 8 8 10-9M4 23h11M8 29h6M1 35h14"/>
-          </svg>
-          <h2>Find a time</h2>
+          <h2>Appointments</h2>
           <p>
-            Use the practice’s contact form to request a session. Martin will need to confirm your time.
-            For current rates, session lengths and hours, call or email him directly.
+            Send Martin a few times that work for you. He’ll need to confirm your appointment. For
+            rates, session lengths and hours, call or email him directly.
           </p>
-          <a class="cta dark" href="https://sacsportsmassage.com/contact/"
-            >Open appointment form
+          <a class="cta dark" href="https://sacsportsmassage.com/contact/">
+            Open appointment form
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8" /></svg>
           </a>
+          <div class="channels">
+            <a href="tel:+19162160075">(916) 216-0075</a>
+            <a href="mailto:martin@sacsportsmassage.com">martin@sacsportsmassage.com</a>
+          </div>
         </div>
-        <div class="address" id="location">
-          <h3>Contact Martin</h3>
-          <a href="tel:+19162160075">(916) 216-0075</a>
-          <a href="mailto:martin@sacsportsmassage.com">martin@sacsportsmassage.com</a>
-          <h3>Office</h3>
-          <address>3112 O Street, Suite 23<br />Sacramento, CA 95816</address>
-          <p>The practice lists Suite 23. Please confirm the suite with Martin before visiting.</p>
-          <a
-            class="text-link"
-            href="https://www.google.com/maps/search/?api=1&amp;query=3112%20O%20Street%2C%20Sacramento%2C%20CA%2095816"
-            >Get directions to the building</a
-          >
+        <div class="arrival" id="location">
+          <h3 class="sr">Office location</h3>
+          <div class="bib">
+            <div class="bib-head">Sacramento Sports Massage</div>
+            <address>
+              <strong>3112 O Street</strong>
+              <span>Suite 23</span><span>Sacramento, CA 95816</span>
+            </address>
+            <div class="tear-off">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=3112%20O%20Street%2C%20Sacramento%2C%20CA%2095816"
+                >Get directions</a
+              >
+              <button hidden type="button" class="copy-address">Copy address</button>
+              <span class="sr" aria-live="polite" id="copy-status"></span>
+            </div>
+          </div>
+          <p>
+            Look for the building at O Street and Alhambra Boulevard. Please confirm Suite 23 with
+            Martin before you visit.
+          </p>
         </div>
       </section>
     </main>

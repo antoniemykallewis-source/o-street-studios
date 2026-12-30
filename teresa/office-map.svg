@@ -1,0 +1,29 @@
+<svg viewBox="0 0 610 370" xmlns="http://www.w3.org/2000/svg" width="610" height="370">
+ <defs>
+  <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" fill="#faf4df" opacity=".18"/></pattern>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><path d="M0 0V8" stroke="#90b4a6" stroke-width="2" opacity=".36"/></pattern>
+ </defs>
+ <path fill="#f9f2de" d="M0 0H610V370H0Z"/>
+ <path fill="#377372" d="M20 0H167V176H20ZM20 207H167V370H20ZM210 0H473V74H210ZM210 107H473V176H210ZM210 207H473V250H210ZM210 282H473V370H210ZM506 0H571V176H506ZM506 207H571V370H506ZM600 0H610V176H600ZM600 207H610V370H600Z"/>
+ <path fill="#245560" d="M20 0H167V176H20ZM210 282H473V370H210ZM506 207H571V370H506Z"/>
+ <path fill="url(#grain)" d="M210 0H473V74H210ZM20 207H167V370H20ZM506 0H571V176H506Z"/>
+ <path fill="url(#hatch)" d="M20 0H167V176H20ZM210 282H473V370H210ZM506 207H571V370H506Z"/>
+ <path fill="#fcbd59" d="M210 207H280V250H210Z"/>
+ <path d="M245 150V226" stroke="#102e47" stroke-width="4"/>
+ <circle cx="245" cy="226" r="11" fill="#102e47"/><circle cx="245" cy="226" r="4" fill="#ffefc3"/>
+ <rect x="220" y="118" width="145" height="48" fill="#102e47"/>
+ <g font-family="Arial,sans-serif" fill="#102e47" text-anchor="middle" letter-spacing=".35">
+  <text x="292" y="150" fill="#fff6d7" font-size="22" font-weight="700">Suite 14</text>
+  <text transform="translate(196 98)rotate(-90)" font-size="18" font-weight="700">Alhambra Blvd</text>
+  <text transform="translate(496 286)rotate(-90)" font-size="18">32nd St</text>
+  <text x="347" y="97" font-size="17">Carly Way</text>
+  <text x="353" y="273" font-size="17">Casita Way</text>
+  <text x="370" y="199" font-size="20" font-weight="700">O Street</text>
+  <text x="89" y="199" font-size="18" font-weight="700">O St</text>
+ </g>
+ <g transform="translate(78 55)rotate(-19)">
+  <path fill="#f9f2de" d="M0-26L12 13L0 4L-12 13Z"/>
+  <path fill="#fcbd59" d="M0-26L12 13L0 4Z"/>
+  <text text-anchor="middle" font-size="17" y="35" font-family="Arial,sans-serif" fill="#f9f2de">N</text>
+ </g>
+</svg>
