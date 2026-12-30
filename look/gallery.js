@@ -7,6 +7,48 @@ const projects = [
     'Find a rental, ask about management or request a repair from the first screen.',
   ],
   [
+    'seyvertsen',
+    'Law Office of Eric Seyvertsen',
+    'Seyvertsen Law',
+    'seyvertsenlaw.com',
+    'Compare Chapters 7 and 13, print the guide or check when Eric is taking consultations.',
+  ],
+  [
+    'mystic-waters',
+    'Mystic Waters Reiki',
+    'Mystic Waters',
+    'mysticwatersreiki.com',
+    'Touch the pond, compare sessions with Elizabeth and open the booking calendar.',
+  ],
+  [
+    'patience',
+    'Patience B. Silva, LCSW',
+    'Patience Silva',
+    'www.patiencedayton.com',
+    'Compare fees by appointment type and open the practice’s secure client portal.',
+  ],
+  [
+    'all-saints',
+    'All Saints Counseling',
+    'All Saints',
+    'allsaintscounseling.com',
+    'Meet five therapists, see where they practice and reach each clinician directly.',
+  ],
+  [
+    'sacred-rose',
+    'Sacred Rose Arts',
+    'Sacred Rose',
+    'www.sacredrosearts.com',
+    'Book studio time with Rose, compare Reiki classes or browse her handmade pendants.',
+  ],
+  [
+    'gisla',
+    'Gregory B. Gisla, Psy.D.',
+    'Gregory Gisla',
+    'npiregistry.cms.hhs.gov/provider-view/1386015717',
+    'No practice website verified. Compare the public provider record with a new office and referral guide.',
+  ],
+  [
     'sports',
     'Sacramento Sports Massage',
     'Sports Massage',
@@ -19,13 +61,6 @@ const projects = [
     'Docs-We-Prep',
     'docsweprep.com',
     'Choose a family court topic and print a question sheet for the first appointment.',
-  ],
-  [
-    'ohana',
-    'Ohana Counseling',
-    'Ohana',
-    'ohana-counseling.weebly.com',
-    'Choose a session, then switch between English, Spanish and Japanese.',
   ],
   [
     'new-story',
@@ -47,13 +82,6 @@ const projects = [
     'Teresa Upton',
     null,
     'No official website verified. See how Teresa’s first visit guide evolved.',
-  ],
-  [
-    'mega',
-    'Mega Electrical',
-    'Mega Electrical',
-    null,
-    'No official website verified. Compare two versions of the interactive lighting study.',
   ],
 ]
 const $ = (q) => document.querySelector(q),
@@ -126,14 +154,29 @@ function draw(move = 0) {
   $('.intro p').textContent = description
   $('.count').textContent = selected + 1 + ' of ' + projects.length
   panels.forEach((a, i) => {
-    const label = i ? 'Vessel concept' : host ? 'Original site' : 'First concept'
-    a.href = i ? './' + id + '/' : host ? 'https://' + host + '/' : prefix + 'first/' + id + '/'
+    const profile = id === 'gisla' && !i
+    const label = i
+      ? 'Vessel concept'
+      : profile
+        ? 'Provider record'
+        : host
+          ? 'Original site'
+          : 'First concept'
+    a.href = i
+      ? './' + id + '/'
+      : profile
+        ? 'https://' + host
+        : host
+          ? 'https://' + host + '/'
+          : prefix + 'first/' + id + '/'
     a.querySelector('h2').textContent = label
     a.querySelector('span').textContent = i
       ? 'Open concept'
-      : host
-        ? 'Open site'
-        : 'Open first version'
+      : profile
+        ? 'Open record'
+        : host
+          ? 'Open site'
+          : 'Open first version'
     const img = a.querySelector('img')
     img.alt = name + ' — ' + label
     const path = source(id, !i, phone)
@@ -192,7 +235,15 @@ $$('button[data-device]').forEach((b) =>
 )
 $('.next').onclick = () => choose(selected + 1, 1)
 $('.prev').onclick = () => choose(selected - 1, -1)
-$('.index').onclick = () => catalog.showModal()
+$('.index').onclick = () => {
+  catalog.showModal()
+  const current = catalog.querySelector('[aria-current]')
+  if (
+    current.offsetTop + current.offsetHeight > catalog.clientHeight ||
+    current.offsetTop < catalog.scrollTop + catalog.querySelector('.top').offsetHeight
+  )
+    catalog.scrollTop = current.offsetTop - catalog.querySelector('.top').offsetHeight - 10
+}
 $$('[data-exit]').forEach((b) => (b.onclick = () => b.closest('dialog').close()))
 for (const d of [viewer, catalog])
   d.addEventListener('click', (e) => {

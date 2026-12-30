@@ -315,8 +315,8 @@ h2 {
 }
 .strip {
   display: grid;
-  grid-template-columns: repeat(8, minmax(0, 1fr));
-  gap: clamp(8px, 1vw, 18px);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(20px, 2vw, 36px) clamp(8px, 1vw, 18px);
   border-top: 2px solid;
   padding: 22px 4px 6px;
   margin-inline: -4px;
@@ -455,7 +455,7 @@ html:has(dialog[open]) {
     width: 93%;
   }
   .strip {
-    grid-template-columns: repeat(8, minmax(124px, 1fr));
+    grid-template-columns: repeat(12, minmax(124px, 1fr));
     overflow: auto;
     scrollbar-width: thin;
     padding-bottom: 14px;
@@ -633,7 +633,7 @@ html:has(dialog[open]) {
   }
   .strip {
     padding-top: 18px;
-    grid-template-columns: repeat(8, 29vw);
+    grid-template-columns: repeat(12, 29vw);
     gap: 10px;
   }
   .strip a span {
