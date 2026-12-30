@@ -65,11 +65,10 @@ button {
   outline: 3px solid #387cab;
   outline-offset: 4px;
 }
-[hidden],
-.symbols {
+[hidden] {
   display: none;
 }
-svg {
+.close svg {
   display: block;
   fill: none;
   stroke: currentColor;
@@ -151,7 +150,6 @@ nav a:hover,
   justify-content: center;
   min-height: 50px;
   font-weight: 620;
-  gap: 11px;
   border-radius: 6px;
   width: fit-content;
 }
@@ -166,16 +164,12 @@ nav a:hover,
   color: white;
   min-height: 56px;
   padding: 0 26px;
-  gap: 16px;
 }
 .call:hover,
 .button:hover {
   background: var(--plum);
   color: white;
   border-color: var(--plum);
-}
-.down {
-  transform: rotate(90deg);
 }
 
 .hero {
@@ -417,40 +411,17 @@ figcaption span {
   font-size: clamp(37px, 3.5vw, 52px);
 }
 ol {
-  list-style: none;
   margin-top: 38px;
-  padding: 0;
-  position: relative;
+  padding-left: 1.5em;
 }
 li {
-  position: relative;
-  padding: 0 0 26px 35px;
-  border-left: 1px dashed #e69d89;
-  margin-left: 10px;
+  padding: 0 0 26px 0.5em;
 }
-li:before {
-  position: absolute;
-  content: '';
-  top: 2px;
-  width: 16px;
-  height: 16px;
-  background: #461b2c;
-  border: 2px solid #ffc0ac;
-  left: -10px;
-}
-li:after {
-  content: '';
-  position: absolute;
-  top: 2px;
-  left: -4px;
-  width: 7px;
-  height: 12px;
-  transform: rotate(35deg);
-  border: solid #ffc0ac;
-  border-width: 0 2px 2px 0;
+li::marker {
+  font-weight: 700;
+  color: var(--peach);
 }
 li:last-child {
-  border: none;
   padding-bottom: 0;
 }
 li h3 {
@@ -717,8 +688,8 @@ footer .out {
     font-size: 12px;
   }
   .call {
-    width: 44px;
-    padding: 0;
+    padding: 0 clamp(12px, 3.2vw, 20px);
+    font-size: 16px;
   }
   .call span {
     display: none;
@@ -890,12 +861,6 @@ footer .out {
 .directions:hover,
 #print:hover {
   color: var(--plum);
-}
-.out::after,
-.directions::after {
-  content: '›';
-  font-weight: 700;
-  margin-left: 7px;
 }
 #print {
   padding: 10px 12px;

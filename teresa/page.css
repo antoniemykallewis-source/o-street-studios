@@ -30,8 +30,7 @@ dl,
 dd {
   margin: 0;
 }
-[hidden],
-.defs {
+[hidden] {
   display: none;
 }
 .skip {
@@ -57,19 +56,8 @@ label {
   outline: 3px solid currentColor;
   outline-offset: 6px;
 }
-img,
-svg {
+img {
   display: block;
-}
-svg {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  width: 19px;
-  height: 19px;
-  flex: none;
 }
 .wrap {
   width: min(86%, 1340px);
@@ -120,7 +108,6 @@ nav a,
 footer a {
   min-height: 44px;
   width: fit-content;
-  gap: 10px;
 }
 nav a {
   display: flex;
@@ -128,9 +115,6 @@ nav a {
 }
 .number {
   font-weight: 650;
-}
-header .number svg {
-  color: var(--sun);
 }
 a:is(.number, .cert):hover,
 nav a:hover,
@@ -215,18 +199,10 @@ h1 span {
 .button:focus-visible {
   outline-color: var(--paper);
 }
-.button svg {
-  width: 22px;
-  height: 22px;
-}
 .cert {
   font-size: 15px;
   margin-top: 0;
   color: #dfe9e5;
-}
-.down {
-  transform: rotate(135deg);
-  width: 16px;
 }
 h2 {
   font-size: clamp(45px, 4.45vw, 68px);
@@ -422,10 +398,6 @@ footer a:last-child {
   header .number {
     display: flex;
     font-size: 15px;
-    gap: 6px;
-  }
-  header .number svg {
-    width: 17px;
   }
   .brand {
     font-size: 11px;
@@ -444,9 +416,6 @@ footer a:last-child {
   .directions {
     font-size: 15px;
     gap: 6px;
-  }
-  .directions svg {
-    width: 16px;
   }
   .hero .wrap {
     display: flex;
@@ -567,9 +536,6 @@ footer a:last-child {
 }
 #copy {
   font-size: 15px;
-  display: flex;
-  align-items: center;
-  gap: 9px;
   background: var(--ink);
   color: var(--paper);
   text-decoration: none;
@@ -762,17 +728,6 @@ figcaption {
   label:has(:checked)::after {
     transform: scaleX(1);
   }
-  .number svg,
-  .button svg,
-  .directions svg {
-    transition: transform 0.22s ease;
-  }
-  header .number:hover svg {
-    transform: translateY(3px);
-  }
-  .button:hover svg {
-    transform: rotate(-10deg);
-  }
 
   @supports (animation-timeline: view()) {
     .art {
@@ -814,9 +769,6 @@ header .brand span {
   border-left: 1px solid #a9b6b0;
   color: #3b504a;
   font-size: 13px;
-}
-header .number svg {
-  color: currentColor;
 }
 header nav a:hover,
 header a.number:hover,

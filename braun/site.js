@@ -102,22 +102,26 @@ const captions = [
   'A shaded porch under an oak',
   'A house with a sunny terrace',
 ]
+const thumbnails = [...document.querySelectorAll('.gallery button')]
 let current = 0
-function advance(direction) {
-  current = (current + direction + pictures.length) % pictures.length
-  pictures.forEach((picture, n) => picture.classList.toggle('current', n === current))
-  find('.count b').textContent = String(current + 1).padStart(2, '0')
-  find('.count').style.setProperty('--n', (current + 1) / pictures.length)
+function showPhoto(index) {
+  current = (index + pictures.length) % pictures.length
+  pictures.forEach((picture, n) => {
+    picture.classList.toggle('current', n === current)
+    thumbnails[n].setAttribute('aria-pressed', String(n === current))
+  })
   find('#announcement').textContent =
     captions[current] + '. Photo ' + (current + 1) + ' of ' + pictures.length
 }
-document.querySelectorAll('[data-dir]').forEach((button) => {
-  button.addEventListener('click', () => advance(Number(button.dataset.dir)))
+thumbnails.forEach((button, index) => {
+  button.addEventListener('click', () => showPhoto(index))
 })
 find('.gallery').addEventListener('keydown', (event) => {
+  const index = thumbnails.indexOf(event.target)
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault()
-    advance(event.key === 'ArrowRight' ? 1 : -1)
+    showPhoto(index + (event.key === 'ArrowRight' ? 1 : -1))
+    thumbnails[current].focus({ preventScroll: true })
   }
 })
 let origin
@@ -135,7 +139,7 @@ hero.addEventListener(
     if (!origin || event.touches.length) return
     const x = event.changedTouches[0].clientX - origin.clientX
     const y = event.changedTouches[0].clientY - origin.clientY
-    if (Math.abs(x) > 60 && Math.abs(x) > Math.abs(y) * 2) advance(x < 0 ? 1 : -1)
+    if (Math.abs(x) > 60 && Math.abs(x) > Math.abs(y) * 2) showPhoto(current + (x < 0 ? 1 : -1))
     origin = null
   },
   { passive: true },

@@ -56,22 +56,6 @@ button {
   outline: 3px solid currentColor;
   outline-offset: 5px;
 }
-svg {
-  width: 21px;
-  height: 21px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  flex-shrink: 0;
-  transition: translate 0.3s;
-}
-.defs {
-  position: absolute;
-  width: 0;
-  height: 0;
-}
 .skip:not(:focus) {
   position: absolute;
   clip-path: inset(50%);
@@ -86,12 +70,6 @@ svg {
   left: 0;
   background: white;
   padding: 15px;
-}
-.out {
-  rotate: -45deg;
-}
-.down {
-  rotate: 90deg;
 }
 .wrap {
   width: min(87.8%, 1560px);
@@ -164,7 +142,6 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
   width: fit-content;
   font-size: 17px;
   font-weight: 600;
@@ -188,7 +165,6 @@ header .pill {
 .line {
   font-weight: 700;
   padding: 4px 0;
-  gap: 9px;
 }
 .blue {
   color: var(--paper);
@@ -449,12 +425,6 @@ dialog p {
     background: #683c78;
     border-color: #683c78;
   }
-  a:hover .out {
-    translate: 3px -3px;
-  }
-  .blue:hover svg {
-    translate: 4px 0;
-  }
   .line:hover,
   .referrals a:hover {
     color: var(--orange);
@@ -479,7 +449,6 @@ dialog p {
   }
   .actions .blue {
     padding: 16px 20px;
-    gap: 16px;
   }
   .spread {
     gap: 7%;
@@ -556,7 +525,6 @@ dialog p {
   }
   .actions .blue {
     padding: 15px 16px;
-    gap: 10px;
   }
   .spread {
     gap: 5%;
@@ -589,10 +557,6 @@ dialog p {
   header .pill {
     font-size: 14px;
     padding: 10px 14px;
-    gap: 6px;
-  }
-  header .pill svg {
-    width: 16px;
   }
   .cover {
     display: flex;
@@ -639,9 +603,6 @@ dialog p {
   .basics p {
     font-size: 15px;
   }
-  .basics .line {
-    gap: 6px;
-  }
   .spread {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -681,9 +642,6 @@ dialog p {
   }
 }
 @media (max-width: 370px) {
-  header .pill svg {
-    display: none;
-  }
   .brand span {
     font-size: 21px;
   }
@@ -707,10 +665,6 @@ dialog p {
   }
   .actions .blue {
     padding-inline: 12px;
-    gap: 6px;
-  }
-  .actions svg {
-    width: 16px;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -931,22 +885,9 @@ header .pill:hover {
   font-weight: 550;
   white-space: nowrap;
 }
-.basics > svg {
-  color: var(--orange);
-  width: 32px;
-  height: 32px;
-  transition: rotate 0.55s;
-}
-.basics:hover > svg {
-  rotate: 45deg;
-}
 @media (max-width: 860px) {
   .basics {
     flex-direction: column;
-  }
-  .basics > svg {
-    width: 24px;
-    height: 24px;
   }
 }
 @media (max-width: 370px) {
@@ -1065,9 +1006,6 @@ h1,
   }
   .questions summary {
     padding-block: 20px;
-  }
-  .basics > svg {
-    display: none;
   }
 }
 /* A three-part studio photograph surrounds the introduction. */

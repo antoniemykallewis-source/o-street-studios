@@ -233,7 +233,6 @@ h1 span {
   justify-content: center;
   background: var(--ink);
   color: white;
-  gap: 13px;
   font-weight: 600;
   font-size: clamp(18px, 1.6vw, 30px);
   padding: 13px 25px;
@@ -823,13 +822,6 @@ footer a {
 #visit a:not(.talk) {
   font-weight: 650;
   color: #fff2bc;
-}
-.before-you-call:after,
-#people a:after,
-#learn:after,
-#visit a:not(.talk):after {
-  content: '›';
-  padding-left: 6px;
 }
 
 a,

@@ -222,7 +222,6 @@ h2 {
 }
 .line {
   width: fit-content;
-  gap: 18px;
   text-decoration: none;
   font-weight: 600;
   min-height: 44px;
@@ -232,17 +231,9 @@ h2 {
 .line:hover {
   color: var(--ink);
 }
-#work .line::after,
-#visit .line::after {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border: solid currentColor;
-  border-width: 2px 2px 0 0;
-  transform: rotate(45deg);
-}
-.line svg {
-  width: 19px;
+.intro .line {
+  font-size: clamp(17px, 1.37vw, 23px);
+  letter-spacing: -.012em;
 }
 .portrait {
   position: relative;
@@ -848,12 +839,6 @@ footer > p {
       color 0.25s,
       background-color 0.25s,
       border-color 0.25s;
-  }
-  .line svg {
-    transition: transform 0.35s;
-  }
-  .line:hover svg {
-    transform: translateY(4px);
   }
   #four::after {
     transition: transform 0.18s ease-out;

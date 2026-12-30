@@ -524,12 +524,5 @@ dialog a {
   letter-spacing: 0;
   gap: 10px;
 }
-.label:before {
-  content: '';
-  width: 16px;
-  height: 21px;
-  background: var(--amber);
-  clip-path: polygon(46% 0, 95% 0, 54% 42%, 100% 42%, 16% 100%, 36% 56%, 0 56%);
-}
 
 a, button, a:hover, a:focus-visible { text-decoration:none }

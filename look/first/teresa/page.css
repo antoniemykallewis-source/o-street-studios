@@ -36,8 +36,7 @@ dl,
 dd {
   margin: 0;
 }
-[hidden],
-.defs {
+[hidden] {
   display: none;
 }
 .skip {
@@ -63,19 +62,8 @@ label {
   outline: 3px solid currentColor;
   outline-offset: 6px;
 }
-img,
-svg {
+img {
   display: block;
-}
-svg {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  width: 19px;
-  height: 19px;
-  flex: none;
 }
 .wrap {
   width: min(86%, 1340px);
@@ -135,9 +123,6 @@ nav a {
 }
 .number {
   font-weight: 650;
-}
-header .number svg {
-  color: var(--sun);
 }
 a:is(.number, .cert, .link):hover,
 nav a:hover,
@@ -219,18 +204,10 @@ h1 span {
 .button:focus-visible {
   outline-color: var(--paper);
 }
-.button svg {
-  width: 22px;
-  height: 22px;
-}
 .cert {
   font-size: 15px;
   margin-top: 0;
   color: #dfe9e5;
-}
-.down {
-  transform: rotate(135deg);
-  width: 16px;
 }
 .split {
   display: grid;
@@ -452,9 +429,6 @@ footer a:last-child {
     display: flex;
     font-size: 15px;
     gap: 6px;
-  }
-  header .number svg {
-    width: 17px;
   }
   .brand {
     font-size: 11px;

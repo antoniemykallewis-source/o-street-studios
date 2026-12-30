@@ -127,18 +127,11 @@ dialog button:hover,
   align-self: end;
   z-index: 1;
 }
+
 .label {
   color: var(--amber);
-  font:
-    600 clamp(13px, 0.94vw, 18px)/1.4 Spline,
-    sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 0.105em;
-  display: flex;
-  gap: 14px;
-  align-items: center;
+  font: 600 clamp(15px, 1.19vw, 21px)/1.4 Spline, sans-serif;
 }
-
 h1 {
   font: 700 clamp(64px, 7.65vw, 154px)/1.005 var(--display);
   letter-spacing: -0.048em;
@@ -437,10 +430,6 @@ dialog a {
   .copy {
     align-self: stretch;
   }
-  .label {
-    font-size: 12px;
-    gap: 10px;
-  }
 
   h1 {
     font-size: clamp(35px, 10vw, 64px);
@@ -531,19 +520,6 @@ dialog a {
   }
 }
 
-.label {
-  font-size: clamp(15px, 1.19vw, 21px);
-  text-transform: none;
-  letter-spacing: 0;
-  gap: 10px;
-}
-.label:before {
-  content: '';
-  width: 16px;
-  height: 21px;
-  background: var(--amber);
-  clip-path: polygon(46% 0, 95% 0, 54% 42%, 100% 42%, 16% 100%, 36% 56%, 0 56%);
-}
 /* Two views of the same building */
 [hidden] {
   display: none !important;
@@ -553,31 +529,15 @@ dialog a {
   top: 0;
   right: 0;
   z-index: 2;
-  font-size: 15px;
-  display: flex;
-  align-items: center;
+  font-size: clamp(15px, 1.1vw, 19px);
+  font-weight: 600;
   min-height: 44px;
-  gap: 9px;
-}
-.layers svg {
-  width: 26px;
-  height: 26px;
-  stroke-width: 1.65;
-  fill: none;
-  stroke: var(--amber);
+  color: var(--amber);
+  white-space: nowrap;
 }
 .layers:hover,
 .has-lift .layers {
-  color: var(--amber);
-}
-.layers svg path {
-  transition: transform 0.4s var(--ease);
-}
-.has-lift .layers path:first-child {
-  transform: translateY(-4px);
-}
-.has-lift .layers path:last-child {
-  transform: translateY(2px);
+  color: white;
 }
 .assembly {
   transform-origin: 450px 805px;
@@ -625,21 +585,6 @@ dialog a {
   border-top: 1px solid var(--line);
 }
 .midway a,
-.return {
-  color: var(--amber);
-  display: inline-flex;
-  gap: 14px;
-  align-items: center;
-  font-weight: 600;
-  text-decoration: none;
-  min-height: 46px;
-}
-.midway svg {
-  transition: transform 0.4s var(--ease);
-}
-.midway a:hover svg {
-  transform: translateY(4px);
-}
 .midway span {
   font-size: 15px;
   color: var(--text);
@@ -759,18 +704,6 @@ input[type='range']::-moz-range-thumb {
   margin: 24px 0 16px;
   max-width: 46ch;
 }
-.return {
-  text-decoration: none;
-}
-.return:after {
-  content: '';
-  width: 10px;
-  height: 10px;
-  transform: rotate(45deg);
-  border-left: 2px solid;
-  border-top: 2px solid;
-  margin-top: 5px;
-}
 .return:hover,
 .midway a:hover {
   color: white;
@@ -791,23 +724,14 @@ body:has(dialog[open]) {
 }
 @media (max-width: 760px) {
   .layers {
-    font-size: 13px;
-    top: -4px;
-    max-width: 26%;
-    text-align: left;
-    line-height: 1.15;
-    gap: 5px;
-  }
-  .layers svg {
-    width: 22px;
-    flex: none;
+    font-size: 14px;
+    top: -6px;
   }
   .midway {
     min-height: 67px;
   }
   .midway a {
     font-size: 16px;
-    gap: 6px;
   }
   .midway span {
     font-size: 13px;
@@ -832,11 +756,6 @@ body:has(dialog[open]) {
   }
 }
 @media (max-width: 365px) {
-  .layers {
-    display: grid;
-    gap: 2px;
-    justify-items: start;
-  }
   .midway span {
     text-align: right;
     max-width: 16ch;
@@ -875,9 +794,6 @@ dialog button:hover {
 }
 .master:hover {
   background: #2a3339;
-}
-.label:before {
-  display: none;
 }
 
 a,

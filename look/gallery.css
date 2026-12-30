@@ -59,13 +59,9 @@ img {
   width: 100%;
   height: auto;
 }
-svg {
-  width: 19px;
-  height: 19px;
-  flex-shrink: 0;
-  stroke: currentColor;
-  stroke-width: 1.9;
-  fill: none;
+.caption b,
+.actions .short {
+  display: none;
 }
 :focus-visible {
   outline: 3px solid #3155ff;
@@ -175,13 +171,6 @@ time {
   color: var(--ink);
   background: var(--lime);
 }
-.share svg {
-  transform: rotate(0);
-  transition: transform 0.2s;
-}
-.share:hover svg {
-  transform: rotate(12deg);
-}
 .share:hover,
 .focus:hover {
   color: #434f00;
@@ -265,11 +254,6 @@ h2 {
   font-size: 14px;
   font-weight: 580;
 }
-.caption svg {
-  width: 18px;
-  height: 18px;
-  transition: transform 0.22s;
-}
 .frame {
   position: relative;
   background: #f7f7f4;
@@ -302,9 +286,6 @@ h2 {
     transform: translate(-2px, -2px);
     box-shadow: 5px 5px 0 var(--ink);
   }
-  article a:hover svg {
-    transform: translate(2px, -2px);
-  }
 }
 .bar {
   gap: 14px;
@@ -321,27 +302,16 @@ h2 {
 }
 .browse button,
 .top button {
-  min-width: 44px;
+  min-width: 68px;
   border: 1.5px solid;
-  padding: 0;
+  padding: 0 14px;
 }
 .browse button:hover {
   background: var(--lime);
 }
-.prev svg {
-  transform: rotate(180deg);
-}
-.browse svg {
-  width: 23px;
-  height: 23px;
-}
 .count {
   white-space: nowrap;
   font: 550 14px/1 var(--mono);
-}
-.count span {
-  color: #696969;
-  font-weight: 400;
 }
 .strip {
   display: grid;
@@ -532,15 +502,18 @@ html:has(dialog[open]) {
   .studio {
     width: 117px;
   }
-  .local,
-  .actions .share span {
+  .actions .wide {
     display: none;
+  }
+  .actions .short {
+    display: inline;
   }
   .actions {
     gap: 4px;
   }
   .actions .share {
-    padding: 0 12px;
+    font-size: 14px;
+    padding: 0 9px;
   }
   .index {
     padding: 0 12px;
@@ -579,7 +552,12 @@ html:has(dialog[open]) {
   .browse {
     grid-column: 1;
     grid-row: 2;
-    gap: 10px;
+    gap: 8px;
+  }
+  .browse button {
+    min-width: 48px;
+    padding: 0 8px;
+    font-size: 13px;
   }
   .count {
     font-size: 13px;
@@ -595,9 +573,6 @@ html:has(dialog[open]) {
     gap: 6px;
     padding: 0 10px;
     min-height: 38px;
-  }
-  .summary .formats svg {
-    display: none;
   }
   .bar .share {
     padding-inline: 0;
@@ -621,9 +596,11 @@ html:has(dialog[open]) {
   .caption span {
     display: none;
   }
-  .caption svg {
+  [data-view='mobile'] .caption b {
+    display: block;
     margin-left: auto;
-    width: 16px;
+    font-size: 13px;
+    font-weight: 550;
   }
   [data-view='mobile'] .frame {
     padding: 0;
@@ -639,9 +616,6 @@ html:has(dialog[open]) {
   [data-view='desktop'] .caption span {
     display: block;
     font-size: 13px;
-  }
-  [data-view='desktop'] .caption svg {
-    margin-left: 5px;
   }
   .focus {
     margin: 0;
@@ -699,7 +673,7 @@ html:has(dialog[open]) {
     flex-direction: column;
   }
 }
-@media (max-width: 385px) {
+@media (max-width: 412px) {
   .head {
     height: 65px;
   }
@@ -713,9 +687,6 @@ html:has(dialog[open]) {
     gap: 7px;
   }
   .count {
-    font-size: 12px;
-  }
-  .count span {
     display: none;
   }
   .bar .share {
@@ -730,8 +701,8 @@ html:has(dialog[open]) {
   .caption h2 {
     font-size: 13px;
   }
-  .pick a span {
-    font-size: 12px;
+  .actions .share {
+    padding: 0 5px;
   }
   .pick {
     flex-wrap: wrap;

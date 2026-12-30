@@ -25,28 +25,6 @@
     <script src="./look/gallery.js" defer></script>
   </head>
   <body>
-    <svg aria-hidden="true" style="display: none">
-      <symbol id="link" viewBox="0 0 24 24">
-        <path
-          d="m14 6 2-2a4.3 4.3 0 0 1 6 6l-5 5a4.3 4.3 0 0 1-6 0M10 18l-2 2a4.3 4.3 0 0 1-6-6l5-5a4.3 4.3 0 0 1 6 0"
-        />
-      </symbol>
-      <symbol id="next" viewBox="0 0 24 24"><path d="M2 12h19M13 3l9 9-9 9" /></symbol>
-      <symbol id="desktop" viewBox="0 0 24 24">
-        <rect x="1.5" y="3" width="21" height="14" rx="1.5" />
-        <path d="M12 18v3M6 21h12" />
-      </symbol>
-      <symbol id="mobile" viewBox="0 0 24 24">
-        <rect x="6" y="1.5" width="12" height="21" rx="1.7" />
-        <path d="M10.5 19.5h3" />
-      </symbol>
-      <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
-      <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6" /></symbol>
-      <symbol id="tiles" viewBox="0 0 24 24">
-        <path d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z" fill="currentColor" stroke="none" />
-      </symbol>
-      <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4" /></symbol>
-    </svg>
     <header>
       <div class="page head">
         <a
@@ -62,16 +40,11 @@
           <div><img src="look/emblem.webp" width="640" height="760" alt="" /></div>
         </div>
         <div class="actions">
-          <button
-            class="share"
-            data-copy="pair"
-            aria-label="Copy comparison link"
-            title="Copy comparison link"
-          >
-            <svg><use href="#link" /></svg><span>Copy comparison</span>
+          <button class="share" data-copy="pair" title="Copy a link to this comparison">
+            <span class="wide">Copy comparison</span><span class="short">Copy link</span>
           </button>
           <button class="index" aria-haspopup="dialog" aria-controls="catalog">
-            <svg><use href="#tiles" /></svg><span>Project index</span>
+            <span class="wide">Project index</span><span class="short">Projects</span>
           </button>
         </div>
       </div>
@@ -81,23 +54,23 @@
         <div class="summary">
           <div class="intro" aria-live="polite" aria-atomic="true">
             <h1>Braun Property Services</h1>
-            <p>One place to find a rental, ask about management or request a repair.</p>
+            <p>Find a rental, ask about management or request a repair from the first screen.</p>
           </div>
           <div class="formats" role="group" aria-label="Preview format">
-            <button data-device="desktop" aria-pressed="true">
-              <svg><use href="#desktop" /></svg>Desktop
-            </button>
-            <button data-device="mobile" aria-pressed="false">
-              <svg><use href="#mobile" /></svg>Mobile
-            </button>
+            <button data-device="desktop" aria-pressed="true">Desktop</button>
+            <button data-device="mobile" aria-pressed="false">Mobile</button>
           </div>
         </div>
         <section class="spread" aria-label="Side by side comparison">
           <article class="before">
-            <a target="_blank" rel="noopener noreferrer" href="https://www.braunpropertyservices.com/">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://www.braunpropertyservices.com/"
+            >
               <div class="caption">
                 <h2>Original site</h2>
-                <span>Open site</span><svg><use href="#external" /></svg>
+                <span>Open site</span><b>Open</b>
               </div>
               <div class="frame">
                 <img
@@ -114,7 +87,7 @@
             <a target="_blank" rel="noopener noreferrer" href="./braun/">
               <div class="caption">
                 <h2>Vessel concept</h2>
-                <span>Open concept</span><svg><use href="#external" /></svg>
+                <span>Open concept</span><b>Open</b>
               </div>
               <div class="frame">
                 <img
@@ -131,19 +104,13 @@
         <div class="bar">
           <div class="browse">
             <button class="prev" aria-label="Previous project" title="Previous project">
-              <svg><use href="#next" /></svg>
+              Previous
             </button>
-            <span class="count">01 <span>/ 08</span></span>
-            <button class="next" aria-label="Next project" title="Next project">
-              <svg><use href="#next" /></svg>
-            </button>
+            <span class="count">1 of 8</span>
+            <button class="next" aria-label="Next project" title="Next project">Next</button>
           </div>
-          <button class="focus">
-            <svg><use href="#expand" /></svg>Enlarge
-          </button>
-          <button class="share" data-copy="design">
-            <svg><use href="#link" /></svg>Copy concept link
-          </button>
+          <button class="focus">Enlarge</button>
+          <button class="share" data-copy="design">Copy concept link</button>
         </div>
       </div>
       <nav class="strip" aria-label="Select project"></nav>
@@ -167,18 +134,14 @@
     <dialog id="catalog" aria-labelledby="catalog-title">
       <div class="top">
         <h2 id="catalog-title">Project index</h2>
-        <button aria-label="Close project index" autofocus data-exit>
-          <svg><use href="#close" /></svg>
-        </button>
+        <button aria-label="Close project index" autofocus data-exit>Close</button>
       </div>
       <div class="list"></div>
     </dialog>
     <dialog id="viewer" aria-labelledby="view-title">
       <div class="top">
         <h2 id="view-title">Braun Property Services</h2>
-        <button autofocus data-exit aria-label="Close enlarged view">
-          <svg><use href="#close" /></svg>
-        </button>
+        <button autofocus data-exit aria-label="Close enlarged view">Close</button>
       </div>
       <div class="pic"><img alt="" /></div>
       <div class="pick">
@@ -186,9 +149,7 @@
           <button data-version="0">Original site</button
           ><button data-version="1">Vessel concept</button>
         </div>
-        <a target="_blank" rel="noopener noreferrer"
-          ><span>Open</span><svg><use href="#external" /></svg
-        ></a>
+        <a target="_blank" rel="noopener noreferrer"><span>Open</span></a>
       </div>
     </dialog>
     <div role="status" id="feedback"></div>

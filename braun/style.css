@@ -79,29 +79,11 @@ img {
   height: 100%;
   object-fit: cover;
 }
-svg:not(.brand svg, .defs) {
-  width: 1.36em;
-  height: 1.36em;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transition:
-    translate 0.32s var(--ease),
-    transform 0.32s var(--ease);
-}
 svg {
   flex: none;
 }
 .defs {
   position: absolute;
-}
-.up {
-  transform: rotate(-45deg);
-}
-.prev {
-  transform: rotate(180deg);
 }
 .wrap {
   width: min(88.4%, 1640px);
@@ -287,8 +269,7 @@ dialog .btn.solid:focus-visible {
   color: var(--ink);
   display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 30px;
+  justify-content: center;
   min-height: 56px;
   padding: 0 25px;
   font-size: 16px;
@@ -324,38 +305,33 @@ dialog .btn.solid:focus-visible {
   font-weight: 450;
   letter-spacing: 0.035em;
 }
-.gallery,
-.count {
+.gallery {
   display: flex;
+  gap: clamp(5px, 0.65vw, 12px);
   align-items: center;
-  gap: 10px;
 }
-.count {
-  font-weight: 450;
-  font-size: 14px;
-  font-variant-numeric: tabular-nums;
-  gap: 15px;
-  margin-right: 14px;
+.gallery button {
+  width: clamp(48px, 5.55vw, 100px);
+  height: clamp(44px, 3.7vw, 67px);
+  padding: 2px;
+  background: #241c15;
+  opacity: 0.76;
+  transition:
+    opacity 0.2s ease,
+    background-color 0.2s ease;
 }
-.count b {
-  font-weight: 600;
+.gallery button[aria-pressed='true'],
+.gallery button:hover {
+  opacity: 1;
 }
-.line {
-  width: 80px;
-  height: 1px;
-  background: #ffffff60;
+.gallery button[aria-pressed='true'] {
+  background: var(--chalk);
+  outline: 1px solid transparent;
 }
-.line:after {
-  content: '';
-  display: block;
-  width: 100%;
-  height: 100%;
-  background: currentColor;
-  scale: var(--n, 0.3333) 1;
-  transform-origin: left;
-  transition: scale 0.5s var(--ease);
+.gallery button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
 }
-.gallery button,
 .close {
   display: grid;
   place-items: center;
@@ -386,19 +362,12 @@ dialog .btn.solid:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(10px, 1.25vw, 23px);
+
   height: 46px;
   border-left: 1px solid var(--rule);
-  font-size: clamp(16px, 1.24vw, 22px);
-  font-weight: 520;
-}
-.quick svg.symbol {
-  font-size: 1.16em;
-  stroke-width: 1.45;
-}
-.quick .up {
-  width: 1.1em;
-  font-size: 0.88em;
+  font-size: clamp(17px, 1.26vw, 22px);
+  font-weight: 610;
+  color: #68392a;
 }
 .spread {
   display: grid;
@@ -495,11 +464,9 @@ details p {
 .textlink,
 .notice a {
   display: inline-flex;
-  gap: 20px;
   align-items: center;
 }
 .links a {
-  justify-content: space-between;
   font-weight: 580;
   padding-block: 14px;
   font-size: 17px;
@@ -524,7 +491,7 @@ details p {
 .textlink {
   font-weight: 650;
   padding-block: 6px;
-  gap: 10px;
+  color: #763b27;
 }
 footer {
   background: #2c241f;
@@ -611,25 +578,16 @@ dialog h3 {
   .navlinks.open a:hover {
     color: #844e37;
   }
-  .btn:hover,
-  .contact:hover,
-  .gallery button:hover {
+  .btn:hover {
     color: var(--ink);
     background: var(--gold);
     border-color: var(--gold);
-  }
-  .btn:hover svg:not(.up) {
-    translate: 4px 0;
-  }
-  a:hover .up {
-    translate: 3px -3px;
   }
   .frame:hover img {
     transform: scale(1.035);
   }
   footer a:not(.brand):hover,
-  .links a:hover,
-  .quick a:hover {
+  .links a:hover {
     color: var(--gold);
   }
   dialog .links a:hover,
@@ -657,15 +615,9 @@ dialog h3 {
   .quick h2 {
     font-size: 27px;
   }
-  .quick a {
-    gap: 10px;
-  }
   .directory {
     display: grid;
     grid-template-columns: 1fr 1fr;
-  }
-  .contact {
-    gap: 10px;
   }
 }
 @media (max-width: 890px) {
@@ -748,7 +700,7 @@ dialog h3 {
     font-size: 34px;
   }
   .quick a:first-of-type {
-    border: 0;
+    border-left: 0;
   }
   .spread {
     grid-template-columns: 1fr;
@@ -790,10 +742,6 @@ dialog h3 {
   .contact {
     font-size: 13px;
     padding: 9px 13px;
-    gap: 6px;
-  }
-  .contact .up {
-    width: 1.15em;
   }
   .hero {
     isolation: isolate;
@@ -852,21 +800,6 @@ dialog h3 {
     font-size: 13px;
     letter-spacing: 0;
   }
-  .gallery {
-    gap: 8px;
-  }
-  .gallery button {
-    width: 42px;
-    height: 42px;
-  }
-  .count {
-    font-size: 13px;
-    gap: 7px;
-    margin-right: 3px;
-  }
-  .line {
-    width: 31px;
-  }
   .quick {
     grid-template-columns: 1fr;
     row-gap: 0;
@@ -880,13 +813,8 @@ dialog h3 {
   .quick a {
     justify-content: flex-start;
     border-left: none;
-    border-top: 1px solid var(--rule) !important;
+    border-top: 1px solid var(--rule);
     height: 62px;
-    gap: 17px;
-  }
-  .quick a .up {
-    margin-left: auto;
-    width: 21px;
   }
   .spread {
     padding-block: 60px;
@@ -944,10 +872,6 @@ dialog h3 {
   }
 }
 @media (max-width: 368px) {
-  .contact .up,
-  .count {
-    display: none;
-  }
   .actions .btn {
     font-size: 13px;
     padding-inline: 12px;
@@ -1062,7 +986,13 @@ dialog h3 {
     min-height: 44px;
   }
   .scene:after {
-    background: linear-gradient(#180c0ace, transparent 28%, #21160f88 43%, #1a100fda 83%, #1e1614e6);
+    background: linear-gradient(
+      #180c0ace,
+      transparent 28%,
+      #21160f88 43%,
+      #1a100fda 83%,
+      #1e1614e6
+    );
   }
 }
 .about {
@@ -1172,7 +1102,7 @@ svg.emblem:not(.defs) {
 }
 dialog .links a {
   overflow-wrap: anywhere;
-  gap: 8px;
+  color: #763b27;
 }
 @media (max-width: 890px) {
   .about {
@@ -1237,15 +1167,9 @@ dialog .links a {
   border-radius: 3px;
 }
 .contact {
-  flex-direction: row-reverse;
-  gap: 10px;
   border-color: transparent;
   white-space: nowrap;
   padding-inline: 0;
-}
-.contact .receiver {
-  width: 19px;
-  height: 19px;
 }
 .contact:hover {
   color: var(--gold);
@@ -1263,35 +1187,16 @@ dialog .links a {
   background: var(--gold);
 }
 .quick a {
-  transition: color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
-.quick a:hover {
-  text-decoration: none;
-  color: #844e37;
-}
-.quick a:hover svg {
-  transform: rotate(-7deg);
+.quick a:is(:hover, :focus-visible) {
+  background: #e8decd;
+  color: var(--ink);
 }
 @media (max-width: 640px) {
   .actions .btn {
     min-width: 0;
-  }
-  .quick a:after {
-    content: '';
-    width: 8px;
-    height: 8px;
-    rotate: 45deg;
-    border-right: 1.5px solid;
-    border-top: 1.5px solid;
-    margin-left: auto;
-    margin-right: 5px;
-  }
-  .contact {
-    gap: 6px;
-  }
-}
-@media (max-width: 368px) {
-  .contact .receiver {
-    display: none;
   }
 }

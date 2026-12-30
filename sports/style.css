@@ -106,10 +106,9 @@ nav a:hover {
   width: max-content;
   min-height: 56px;
   justify-content: center;
-  gap: 32px;
   background: var(--orange);
   color: #111210;
-  padding: 14px 24px;
+  padding: 14px 28px;
   font-size: clamp(16px, 1.14vw, 21px);
   letter-spacing: -0.025em;
   font-weight: 800;
@@ -132,17 +131,6 @@ nav a:hover {
   min-height: 46px;
   padding: 10px 23px;
   font-size: clamp(15px, 1.05vw, 19px);
-}
-.cta svg {
-  width: 24px;
-  height: 24px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  transition: transform 0.25s;
-}
-.cta:hover svg {
-  transform: translateX(5px);
 }
 .hero {
   overflow: hidden;
@@ -227,16 +215,10 @@ h1 em {
   display: inline-flex;
   align-items: center;
   min-height: 48px;
-  gap: 9px;
+  white-space: nowrap;
   font-size: clamp(16px, 1.14vw, 21px);
   letter-spacing: -0.02em;
   font-weight: 720;
-}
-.direct svg {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linejoin: round;
 }
 .direct:hover {
   color: #ff997c;
@@ -452,7 +434,6 @@ figcaption {
 .text-link {
   display: inline-block;
   text-decoration: none;
-  text-decoration-thickness: 2px;
   margin-top: 26px;
   font-weight: 750;
 }
@@ -730,6 +711,8 @@ footer p {
   }
   .start {
     margin-top: 22px;
+    gap: clamp(13px, 5.8vw, 28px);
+    flex-wrap: wrap;
   }
   .lanes {
     width: 47%;
@@ -743,29 +726,12 @@ footer p {
     min-height: 51px;
     font-size: 15px;
     padding-inline: 18px;
-    gap: 22px;
   }
   summary {
     min-height: 62px;
   }
-  .start {
-    justify-content: space-between;
-    gap: 6px;
-    max-width: 395px;
-  }
-  .start .cta {
-    gap: 10px;
-    padding-inline: 14px;
-  }
-  .start .cta svg {
-    width: 18px;
-  }
   .direct {
-    gap: 6px;
-    font-size: 14px;
-  }
-  .direct svg {
-    width: 18px;
+    font-size: clamp(14px, 3.75vw, 16px);
   }
   .lanes {
     height: 135px;
@@ -785,25 +751,20 @@ footer p {
   }
 }
 @media (max-width: 385px) {
-  .start .cta svg {
-    display: none;
-  }
   .start .cta {
-    padding-inline: 12px;
-  }
-  .direct svg {
-    width: 15px;
+    padding-inline: 14px;
   }
 }
 @media (max-width: 355px) {
+  .start {
+    gap: 13px;
+  }
   .start .cta {
     font-size: 14px;
+    padding-inline: 10px;
   }
   .direct {
     font-size: 13px;
-  }
-  .direct svg {
-    display: none;
   }
   .tear-off a,
   .copy-address {

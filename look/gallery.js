@@ -65,7 +65,6 @@ const catalog = $('#catalog'),
 const prefix = './look/',
   short = matchMedia('(max-width: 700px)'),
   reduced = matchMedia('(prefers-reduced-motion: reduce)')
-const pad = (n) => String(n).padStart(2, '0')
 let selected = 0,
   forced = '',
   device = '',
@@ -125,12 +124,16 @@ function draw(move = 0) {
   document.title = name + ' — Vessel Archive'
   $('h1').textContent = name
   $('.intro p').textContent = description
-  $('.count').firstChild.textContent = pad(selected + 1) + ' '
+  $('.count').textContent = selected + 1 + ' of ' + projects.length
   panels.forEach((a, i) => {
     const label = i ? 'Vessel concept' : host ? 'Original site' : 'First concept'
     a.href = i ? './' + id + '/' : host ? 'https://' + host + '/' : prefix + 'first/' + id + '/'
     a.querySelector('h2').textContent = label
-    a.querySelector('span').textContent = i ? 'Open concept' : host ? 'Open site' : 'Open first version'
+    a.querySelector('span').textContent = i
+      ? 'Open concept'
+      : host
+        ? 'Open site'
+        : 'Open first version'
     const img = a.querySelector('img')
     img.alt = name + ' — ' + label
     const path = source(id, !i, phone)
@@ -141,7 +144,10 @@ function draw(move = 0) {
     )
     if (move && !reduced.matches)
       a.querySelector('.frame').animate(
-        [{ clipPath: 'inset(0 ' + (move > 0 ? '30% 0 0' : '0 0 30%') + ')' }, { clipPath: 'inset(0)' }],
+        [
+          { clipPath: 'inset(0 ' + (move > 0 ? '30% 0 0' : '0 0 30%') + ')' },
+          { clipPath: 'inset(0)' },
+        ],
         { duration: 265, easing: 'cubic-bezier(.18,.64,.3,1)' },
       )
   })
@@ -231,7 +237,8 @@ window.addEventListener('keydown', (e) => {
   if (viewer.open) return show(1 - enlarged)
   const d = e.key === 'ArrowLeft' ? -1 : 1
   choose(selected + d, d)
-  if (strip.contains(document.activeElement)) strip.children[selected].focus({ preventScroll: true })
+  if (strip.contains(document.activeElement))
+    strip.children[selected].focus({ preventScroll: true })
 })
 let touch
 $('.spread').addEventListener(
